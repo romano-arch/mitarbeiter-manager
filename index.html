@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="MM 2026">
 <meta name="theme-color" content="#1e4fc2">
 <link rel="manifest" id="pwa-manifest">
-<title>MitarbeiterManager v221</title>
+<title>MitarbeiterManager v222</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -1193,7 +1193,7 @@ main{padding:14px 16px}
   </div>
 </div>
 <!-- ── LOCK BANNER ── -->
-<header role="banner"><div class="logo"><div class="logo-mark">👥</div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v221</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
+<header role="banner"><div class="logo"><div class="logo-mark">👥</div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v222</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
 <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
   <div id="sync-bar"><div class="sync-dot" id="sync-dot"></div><span id="sync-text">–</span></div>
   <div class="user-badge" onclick="doLogout()" title="Abmelden"><div class="user-dot"></div><span id="user-name-badge">–</span><span style="color:rgba(255,255,255,.7);font-size:11px">abmelden</span></div>
@@ -1630,6 +1630,20 @@ main{padding:14px 16px}
     <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:18px;border-top:1px solid var(--border);padding-top:12px">
       <button class="btn btn-o" onclick="uebAbbrechen()">Abbrechen</button>
       <button class="btn btn-p" onclick="uebUebernehmen()">✓ Übernehmen und speichern</button>
+    </div>
+  </div>
+</div>
+<!-- v222: Kunde als ehemalig ablegen – mit Datum „Kunde bis“ -->
+<div class="mbg" id="kdendebg" role="dialog" aria-modal="true" aria-label="Kunde ehemalig" style="z-index:var(--z-alert)">
+  <div class="modal" style="max-width:560px;width:100%">
+    <div id="kdende-titel" style="font-size:17px;font-weight:600;margin-bottom:3px">🗄 Kunde ablegen</div>
+    <div style="font-size:13px;color:var(--muted);margin-bottom:14px">Letzter Tag, an dem bei diesem Kunden gearbeitet wurde. Alle Einsätze der Mitarbeiter dort enden an diesem Tag – danach wird nichts mehr abgerechnet.</div>
+    <label style="font-size:12px;font-weight:600">Kunde bis *</label>
+    <input type="date" id="kdende-datum" onchange="kdEndeVorschau()" oninput="kdEndeVorschau()" style="font-size:13px;padding:6px 8px;border:1px solid var(--border);border-radius:6px;font-family:inherit;margin:4px 0 12px;display:block">
+    <div id="kdende-info" style="background:var(--s1);border:1px solid var(--border);border-radius:var(--r);padding:10px 12px;max-height:40vh;overflow:auto"></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:18px;border-top:1px solid var(--border);padding-top:12px">
+      <button class="btn btn-o" onclick="kdEndeSchliessen()">Abbrechen</button>
+      <button class="btn btn-p" onclick="kdEndeSpeichern()">✓ Als ehemalig speichern</button>
     </div>
   </div>
 </div>
@@ -2880,6 +2894,7 @@ async function refreshData() {
     // v172: deleteTestData() hier entfernt - filterte Datensaetze anhand des
     // Namens und speicherte danach automatisch alles zurueck.
     _migrate433();
+    setTimeout(() => { _v222AustrittAufraeumen(); }, 1500);   // v222: Austritte aufraeumen (nur Admin)
     setTimeout(() => { ClaudeExport.schreiben(true).catch(()=>{}); }, 3000);   // v194: Stand fuer Claude
     // v172: _migrateHistoryBis() hier entfernt. Die Routine hatte weder einen
     // Versionsmarker noch eine Pruefung, ob der Altfehler ueberhaupt vorliegt.
@@ -4369,6 +4384,11 @@ kdGrid.innerHTML = kdList.map(k=>{
        <div class="kdc-bar"><i style="width:${Math.min(pct,100)}%;background:${kapBar}"></i></div></div>`
     : `<div class="kdc-kap" style="color:var(--orange)">⚠ Keine Kapazität hinterlegt</div>`);
   const nam = k.kurzname||k.vollname||'';
+  // v222: Enddatum ehemaliger Kunden + unbesetzte Reviere auf der Karte
+  const _kdBis = k.kunde_bis || (standorte.map(s=>gObj(s)).find(o=>o&&o.kunde_bis)||{}).kunde_bis || '';
+  const _kdBisTxt = _kdBis ? new Date(_kdBis+'T12:00:00').toLocaleDateString('de-DE') : '';
+  const _kdUnbes = eh ? 0 : standorte.reduce((s,n)=>s+_objUnbesetzt(gObj(n)).length,0);
+  const _kdUnbesHtml = _kdUnbes ? `<div style="font-size:11px;font-weight:600;color:var(--red);margin-top:4px">⚠ ${_kdUnbes} Revier${_kdUnbes>1?'e':''} unbesetzt – neu besetzen</div>` : '';
   const stTxt = standorte.length>1 ? standorte.length+' Standorte' : (standorte.length===1?'1 Standort':'Kein Standort');
   const adr = k.adresse ? k.adresse.split(',')[0] : '';
   const sub = [adr, stTxt].filter(Boolean).join(' · ');
@@ -4378,12 +4398,12 @@ kdGrid.innerHTML = kdList.map(k=>{
     <div class="kdc-top">
       <div class="kdc-ico" style="${eh?'background:var(--s2)':''}">${eh?'🗄':_kdIcon(nam)}</div>
       <div style="flex:1;min-width:0">
-        <div class="kdc-name" title="${_kdEsc(k.vollname||nam)}">${_kdEsc(nam)}${eh?'<span class="kdc-badge">Ehemalig</span>':''}</div>
+        <div class="kdc-name" title="${_kdEsc(k.vollname||nam)}">${_kdEsc(nam)}${eh?'<span class="kdc-badge">Ehemalig'+(_kdBisTxt?' bis '+_kdBisTxt:' – Datum fehlt')+'</span>':''}</div>
         ${sub?`<div class="kdc-sub">${_kdEsc(sub)}</div>`:''}
       </div>
       ${!isOL()?`<button class="kdc-dots" onclick="event.stopPropagation();kdMenu('${k.id}')" title="Aktionen" aria-label="Aktionen">⋯</button>`:''}
     </div>
-    ${kapHtml}
+    ${kapHtml}${_kdUnbesHtml}
     <div class="kdc-mas">${maList.length?(maChips+extraMA):'<span style="font-size:11px;color:var(--muted2)">Kein Mitarbeiter zugeordnet</span>'}</div>
   </div>`;
 }).join('');
@@ -4448,7 +4468,8 @@ function kdMenu(id){
   }
   h += '<div class="kdc-msep"></div>';
   h += eh
-    ? `<div class="kdc-mi gruen" onclick="event.stopPropagation();_kdMenuClose();toggleEh('${id}',false)">✅ Wieder aktivieren</div>`
+    ? `<div class="kdc-mi" onclick="event.stopPropagation();_kdMenuClose();kdEndeOeffnen('${id}')">📅 Datum „Kunde bis“ eintragen</div>`   /* v222 */
+      + `<div class="kdc-mi gruen" onclick="event.stopPropagation();_kdMenuClose();toggleEh('${id}',false)">✅ Wieder aktivieren</div>`
     : `<div class="kdc-mi rot" onclick="event.stopPropagation();_kdMenuClose();toggleEh('${id}',true)">🗄 Als ehemalig ablegen</div>`;
   const menu = document.createElement('div');
   menu.className = 'kdc-menu';
@@ -4563,7 +4584,7 @@ html += `<tr>
 <td style="color:var(--muted);font-size:11px;font-weight:600">${i + 1}</td>
 <td><input class="rev-inp wide" value="${rev.name || ''}" placeholder="z.B. 1. Stock, Eingangsbereich..." oninput="revUpdate(${i},'name',this.value)"></td>
 <td><input class="rev-inp mono" type="number" step="0.5" min="0" value="${rev.stunden || ''}" placeholder="–" oninput="revUpdate(${i},'stunden',this.value)"></td>
-<td><select class="rev-inp wide" onchange="revUpdate(${i},'maId',this.value)">${maOpts}</select></td>
+<td><select class="rev-inp wide" onchange="revUpdate(${i},'maId',this.value)">${maOpts}</select>${_revUnbesetzt(o,rev)?'<div style="margin-top:3px">'+_UNBES_BADGE+'</div>':''}</td>
 <td><button class="btn-d btn-sm" onclick="revRemove(${i})">✕</button></td>
 </tr>`;
 });
@@ -4882,17 +4903,13 @@ if(kd){
 }
 const name=kd?(kd.kurzname||kd.vollname):oList[0]?.name||'';
 if(zuEh){
-  const beleg=ma.filter(m=>m.status!=='Ausgeschieden'&&oList.some(o=>maKu(m).includes(o.name)));
-  let msg=`⚠ Kunde als ehemalig markieren\n\n"${name}" wirklich markieren?`;
-  if(beleg.length>0)msg+=`\n\n⚠ Achtung: ${beleg.length} Mitarbeiter sind noch zugeordnet!`;
-  if(!confirm(msg))return;
-  oList.forEach(o=>{o.aktiv=false;o.status='ehemalig';});
-  if(kd){kd.status='ehemalig';kd.aktiv=false;}
-  showAlert('Als ehemaligen Kunden markiert','#374151');
+  // v222: immer mit Datum „Kunde bis“ – Dialog beendet auch die Einsaetze
+  kdEndeOeffnen(id);
+  return;
 } else {
-  oList.forEach(o=>{o.aktiv=true;o.status='aktiv';});
-  if(kd){kd.status='aktiv';kd.aktiv=true;}
-  showAlert(`"${name}" reaktiviert ✓`);
+  oList.forEach(o=>{o.aktiv=true;o.status='aktiv';delete o.kunde_bis;});
+  if(kd){kd.status='aktiv';kd.aktiv=true;delete kd.kunde_bis;}
+  showAlert(`"${name}" reaktiviert ✓ – beendete Einsätze der Mitarbeiter bleiben beendet, bei Bedarf im Mitarbeiter neu eintragen.`);
 }
 safeSaveAll("Objekt"); renderObj(); renderDash();
 }
@@ -5221,6 +5238,149 @@ function _uebAnwenden(kunde, wechsel){
 // bekommt einsatz_bis (Historie bleibt, nichts wird geloescht), der Name
 // kommt aus dem Revier, das Revier bleibt mit seinen Stunden unbesetzt stehen.
 // ══════════════════════════════════════════════════════════════════════
+// ══════════════════════════════════════════════════════════════════════
+// v222 – AUSTRITT RAEUMT AUTOMATISCH AUF + UNBESETZTE REVIERE (Romano 01.12.2026)
+// Alter Fehler: Der Uebergabe-Dialog (v187) kam nur beim Speichern des MA und
+// liess sich abbrechen. Am 01.12.2026 standen 48 MA mit vergangenem Austritt
+// noch auf "Aktiv", 40 davon mit Objekten/Stunden, 4 noch in Revieren.
+// Jetzt beim Laden (nur Admin): Austritt vorbei -> MA raus aus allen Revieren
+// aktiver Kunden (Revier bleibt mit Stunden stehen = "unbesetzt"), alle Objekte
+// bekommen einsatz_bis = Austritt (nie nach hinten verschoben). Der Status
+// wechselt erst auf "Ausgeschieden", wenn der Austritt vor dem Vormonat liegt –
+// so bleibt der MA fuer Abrechnung/Listen des Vormonats sichtbar.
+// Lohn/DATEV aendern sich nicht: sie richten sich schon nach dem Austrittsdatum
+// (_maAusgeschiedenImMonat).
+// ══════════════════════════════════════════════════════════════════════
+function _revStdWo(r){
+  if(!r) return 0;
+  return r.modell==='monatlich' ? (parseFloat(r.std_monat)||0) : wSum(r.wochentage||{});
+}
+function _revUnbesetzt(o, r){ return !!o && !isEh(o) && !!r && !r.maId && _revStdWo(r) > 0; }
+function _objUnbesetzt(o){ return (!o || isEh(o)) ? [] : (o.reviere||[]).filter(r=>_revUnbesetzt(o,r)); }
+function _alleUnbesetzt(objListe){
+  const out=[];
+  (objListe||obj).forEach(o=>_objUnbesetzt(o).forEach(r=>out.push({o, r})));
+  return out;
+}
+const _UNBES_BADGE = '<span title="Kein Mitarbeiter eingetragen. Die Stunden des Kunden sind nicht vergeben – bitte neu besetzen." style="font-size:11px;font-weight:600;color:var(--red);background:var(--rbg);border:1px solid var(--rbd);border-radius:6px;padding:2px 8px;white-space:nowrap">⚠ unbesetzt – neu besetzen</span>';
+let _v222AufrLaeuft=false;
+async function _v222AustrittAufraeumen(){
+  if(_v222AufrLaeuft || typeof isAdmin!=='function' || !isAdmin()) return;
+  _v222AufrLaeuft=true;
+  try{
+    const jetzt=new Date();
+    const heute=isoLocal(jetzt);
+    const vorMonatStart=isoLocal(new Date(jetzt.getFullYear(), jetzt.getMonth()-1, 1));
+    const maGe=[], objGe=[];
+    let nRev=0, nStatus=0, nObj=0;
+    ma.forEach(m=>{
+      const aus=String(m.austrittsdatum||'').slice(0,10);
+      const weg = aus ? aus < heute : m.status==='Ausgeschieden';
+      if(!weg) return;
+      let mGe=false;
+      if(aus){
+        (m.objekte||[]).forEach(ob=>{
+          const eb=String(ob.einsatz_bis||'').slice(0,10);
+          if(!eb || eb>aus){ ob.einsatz_bis=aus; mGe=true; nObj++; }
+        });
+        if(m.status!=='Ausgeschieden' && aus < vorMonatStart){ m.status='Ausgeschieden'; mGe=true; nStatus++; }
+      }
+      obj.forEach(o=>{
+        if(isEh(o)) return;
+        const n=_revierFreigeben(o, m.id);
+        if(n){ nRev+=n; if(objGe.indexOf(o)<0) objGe.push(o); }
+      });
+      if(mGe) maGe.push(m);
+    });
+    if(!maGe.length && !objGe.length) return;
+    await Promise.all([
+      maGe.length ? supaSave('mitarbeiter', maGe) : Promise.resolve(),
+      objGe.length ? supaSave('objekte', objGe) : Promise.resolve()
+    ]);
+    updStats(); updFilters(); render();
+    try{ renderObj(); }catch(e){}
+    const teile=[];
+    if(nRev) teile.push(nRev+' Revier(e) freigegeben');
+    if(nObj) teile.push(nObj+' Einsätze zum Austritt beendet');
+    if(nStatus) teile.push(nStatus+' MA auf „Ausgeschieden“ gesetzt');
+    const unb=_alleUnbesetzt().length;
+    showAlert('🧹 Austritte aufgeräumt: '+teile.join(', ')+'.'+(unb?' '+unb+' Revier(e) sind jetzt unbesetzt – bitte neu besetzen (rot markiert).':''), '#c05621');
+  }catch(e){
+    _saveFehler(e, 'Austritte aufräumen');
+  }finally{
+    _v222AufrLaeuft=false;
+  }
+}
+
+// v222: Kunde als ehemalig ablegen MIT Enddatum. Alter Fehler: toggleEh setzte
+// nur den Status, zugeordnete MA liefen ohne einsatz_bis weiter (Lohn haette
+// weiter gerechnet). Jetzt Pflichtdatum „Kunde bis“, alle Einsaetze dort enden.
+let _kdEndeDaten=null;
+function _kdEndeListe(id){
+  let kd=kunden.find(x=>x.id===id), oList=[];
+  if(kd){ oList=(kd.standorte||[]).map(s=>obj.find(x=>x.name===s)).filter(Boolean); }
+  else { const o=obj.find(x=>x.id===id); if(o){ oList=[o]; kd=kunden.find(k=>k.standorte&&k.standorte.includes(o.name)); } }
+  return {kd, oList};
+}
+function kdEndeOeffnen(id){
+  const {kd, oList}=_kdEndeListe(id);
+  if(!oList.length && !kd) return;
+  const name=kd?(kd.kurzname||kd.vollname):oList[0].name;
+  const vorh=(kd&&kd.kunde_bis)||(oList[0]&&oList[0].kunde_bis)||'';
+  _kdEndeDaten={id, name};
+  document.getElementById('kdende-titel').textContent='🗄 '+name+' als ehemaligen Kunden ablegen';
+  const inp=document.getElementById('kdende-datum');
+  inp.value=vorh;
+  kdEndeVorschau();
+  document.getElementById('kdendebg').classList.add('open');
+  setTimeout(()=>inp.focus(),50);
+}
+function kdEndeSchliessen(){ document.getElementById('kdendebg').classList.remove('open'); _kdEndeDaten=null; }
+function _kdEndeBetroffen(oList, datum){
+  const names=new Set(oList.map(o=>o.name));
+  const out=[];
+  ma.forEach(m=>(m.objekte||[]).forEach(ob=>{
+    if(!names.has(ob.kunde)) return;
+    const eb=String(ob.einsatz_bis||'').slice(0,10);
+    if(!datum || !eb || eb>datum) out.push({m, ob, eb});
+  }));
+  return out;
+}
+function kdEndeVorschau(){
+  if(!_kdEndeDaten) return;
+  const {oList}=_kdEndeListe(_kdEndeDaten.id);
+  const datum=document.getElementById('kdende-datum').value;
+  const bt=_kdEndeBetroffen(oList, datum);
+  const dTxt=datum?new Date(datum+'T12:00:00').toLocaleDateString('de-DE'):'…';
+  let h='<div style="font-size:13px;margin-bottom:8px">Ab dem Tag nach dem <strong>'+dTxt+'</strong> werden für diesen Kunden keine Stunden mehr berechnet.</div>';
+  if(bt.length){
+    h+='<div style="font-size:12px;color:var(--muted);margin-bottom:4px">Diese Einsätze enden am '+dTxt+':</div><ul style="margin:0 0 0 18px;padding:0;font-size:12px">'
+      + bt.map(b=>'<li>'+_kdEsc(b.m.nachname+(b.m.vorname?', '+b.m.vorname:''))+' · '+_kdEsc(b.ob.kunde)+' · '+wSum(b.ob.wochentage||{})+' h/Wo'
+        +(b.eb?' <span style="color:var(--muted)">(bisher bis '+new Date(b.eb+'T12:00:00').toLocaleDateString('de-DE')+')</span>':'')+'</li>').join('')
+      + '</ul>';
+  } else {
+    h+='<div style="font-size:12px;color:var(--green)">✓ Kein Mitarbeiter arbeitet nach diesem Datum noch dort.</div>';
+  }
+  document.getElementById('kdende-info').innerHTML=h;
+}
+function kdEndeSpeichern(){
+  if(!_kdEndeDaten) return;
+  const datum=document.getElementById('kdende-datum').value;
+  if(!datum){ showAlert('Bitte das Datum „Kunde bis“ eintragen (letzter Tag mit Leistung).','#c81e1e'); return; }
+  const {kd, oList}=_kdEndeListe(_kdEndeDaten.id);
+  const bt=_kdEndeBetroffen(oList, datum);
+  bt.forEach(b=>{ b.ob.einsatz_bis=datum; });
+  oList.forEach(o=>{ o.aktiv=false; o.status='ehemalig'; o.kunde_bis=datum; });
+  if(kd){ kd.status='ehemalig'; kd.aktiv=false; kd.kunde_bis=datum; }
+  const name=_kdEndeDaten.name;
+  kdEndeSchliessen();
+  safeSaveAll('Kunde ehemalig');
+  renderObj(); renderDash(); render();
+  showAlert('„'+name+'“ ist ehemalig (Kunde bis '+new Date(datum+'T12:00:00').toLocaleDateString('de-DE')+')'+(bt.length?' – '+bt.length+' Einsatz/Einsätze beendet.':'.'),'#374151');
+}
+window.kdEndeOeffnen=kdEndeOeffnen; window.kdEndeSchliessen=kdEndeSchliessen;
+window.kdEndeVorschau=kdEndeVorschau; window.kdEndeSpeichern=kdEndeSpeichern;
+
 function _austrittReviereFaelle(m){
   if(!m || !(m.austrittsdatum || m.status==='Ausgeschieden')) return [];
   return obj.filter(o=>(o.reviere||[]).some(r=>r.maId && String(r.maId)===String(m.id)));
@@ -5748,6 +5908,7 @@ oninput="omRevData[${i}].name=this.value">
   value="${rev.maName||_maNameById(rev.maId)||''}"
   placeholder="MA suchen…" autocomplete="off"
   style="min-width:140px;flex:1">
+${(!rev.maId && _revStdWo(rev)>0 && !isEh(obj.find(x=>x.id===eOid)||{}))?_UNBES_BADGE:''}
 ${_revAbg?`<span title="Nicht mehr aktiv. Namen im Feld löschen und speichern – dann kommt der Übergabe-Dialog. Oder Admin-Werkzeuge → Reviere bereinigen." style="font-size:11px;font-weight:600;color:var(--red);background:var(--rbg);border:1px solid var(--rbd);border-radius:6px;padding:2px 8px;white-space:nowrap">⚠ ${_kdEsc(_revAbg)}</span>`:''}
 <select style="font-size:11px;padding:2px 6px;border:1px solid var(--border);border-radius:5px;background:var(--white);color:var(--text);font-family:inherit"
   onchange="omRevData[${i}].modell=this.value;omRevDraw()">
@@ -10385,8 +10546,15 @@ getVisibleMA().filter(x => x.minijob && x.status !== 'Ausgeschieden').forEach(x 
     else if (s.austrittRisiko || s.ausnahmeGenutzt || s.jahresLohn >= s.jahresGrenze * 0.85) _mjWarn++;
   } catch(e) {}
 });
+// v222: unbesetzte Reviere oben auf der Startseite
+const _dashUnbes = _alleUnbesetzt(_visObj);
+const _dashUnbesHtml = _dashUnbes.length ? `<div style="background:var(--rbg);border:1px solid var(--rbd);border-radius:var(--r);padding:10px 14px;margin-bottom:14px;font-size:13px">
+  <strong style="color:var(--red)">⚠ ${_dashUnbes.length} Revier${_dashUnbes.length>1?'e':''} unbesetzt – bitte neu besetzen</strong>
+  <div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:6px">${_dashUnbes.map(x=>`<span class="kdc-ma" style="cursor:pointer;background:var(--white);border:1px solid var(--rbd);color:var(--red)" onclick="openOM('${x.o.id}','')" title="Kunde öffnen">${_kdEsc(x.o.name)}${x.r.name&&x.r.name!==x.o.name?' · '+_kdEsc(x.r.name):''} · ${Math.round(_revStdWo(x.r)*100)/100} h${x.r.modell==='monatlich'?'/Mo':'/Wo'}</span>`).join('')}</div>
+</div>` : '';
 document.getElementById('dash-c').innerHTML=`
 <div class="dcard" style="grid-column:1/-1;padding:0;background:transparent;border:none;box-shadow:none">
+${_dashUnbesHtml}
 
   <div style="margin-bottom:16px">
     <div style="font-size:19px;font-weight:700">${_gruss}, ${_currentUser||'Chef'} 👋</div>
