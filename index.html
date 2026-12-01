@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="MM 2026">
 <meta name="theme-color" content="#1e4fc2">
 <link rel="manifest" id="pwa-manifest">
-<title>MitarbeiterManager v222</title>
+<title>MitarbeiterManager v223</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -1193,7 +1193,7 @@ main{padding:14px 16px}
   </div>
 </div>
 <!-- ── LOCK BANNER ── -->
-<header role="banner"><div class="logo"><div class="logo-mark">👥</div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v222</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
+<header role="banner"><div class="logo"><div class="logo-mark">👥</div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v223</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
 <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
   <div id="sync-bar"><div class="sync-dot" id="sync-dot"></div><span id="sync-text">–</span></div>
   <div class="user-badge" onclick="doLogout()" title="Abmelden"><div class="user-dot"></div><span id="user-name-badge">–</span><span style="color:rgba(255,255,255,.7);font-size:11px">abmelden</span></div>
@@ -1385,7 +1385,7 @@ main{padding:14px 16px}
     <div class="fg2" style="margin-bottom:8px">
       <div class="fg"><label>Telefon</label><input id="f-tel" maxlength="30"></div>
       <div class="fg"><label>E-Mail</label><input id="f-email" type="email" maxlength="100" placeholder="name@mail.de"></div>
-      <div class="fg"><label>Objektleiter *</label><select id="mam-f-ol"><option value="M">M – Fr. Grippo</option><option value="I">I – Hr. Incecik</option></select></div>
+      <div class="fg"><label>Objektleiter *</label><select id="mam-f-ol"><option value="">– bitte wählen –</option><option value="M">M – Fr. Grippo</option><option value="I">I – Hr. Incecik</option></select></div>
       <div class="fg"><label>Eintrittsdatum</label><input type="date" id="f-ein" oninput="calcUrlaubAnspruch()"></div>
       <div class="fg"><label>Austrittsdatum</label><input type="date" id="f-aus"></div>
     </div>
@@ -1644,6 +1644,17 @@ main{padding:14px 16px}
     <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:18px;border-top:1px solid var(--border);padding-top:12px">
       <button class="btn btn-o" onclick="kdEndeSchliessen()">Abbrechen</button>
       <button class="btn btn-p" onclick="kdEndeSpeichern()">✓ Als ehemalig speichern</button>
+    </div>
+  </div>
+</div>
+<!-- v223: Vorschau Stundenaenderung im Revier -->
+<div class="mbg" id="v223aendbg" role="dialog" aria-modal="true" aria-label="Stundenänderung" style="z-index:var(--z-alert)">
+  <div class="modal" style="max-width:720px;width:100%">
+    <div id="v223aend-titel" style="font-size:17px;font-weight:600;margin-bottom:10px">🕒 Stundenänderung</div>
+    <div id="v223aend-body"></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:18px;border-top:1px solid var(--border);padding-top:12px">
+      <button class="btn btn-o" onclick="v223AendAbbrechen()">Abbrechen</button>
+      <button class="btn btn-p" onclick="v223AendOk()">✓ So speichern</button>
     </div>
   </div>
 </div>
@@ -2034,6 +2045,130 @@ async function supaStateGet(key) {
 async function supaStateSet(key, value) {
   await supaFetch('app_state', 'POST', [{ key, value }]);
 }
+// ── v223: BEWEGLICHE FENSTER (Romano 01.12.2026) ──────────
+// Alter Zustand: alle Dialoge fest in der Mitte, dunkler Hintergrund sperrt
+// alles andere – Vergleichen zweier Fenster unmoeglich.
+// Jetzt: Fenster an der oberen Kante (Titelzeile, 44 px) mit der Maus ziehen.
+// Ein verschobenes Fenster wird "frei": Hintergrund nicht mehr dunkel und nicht
+// mehr gesperrt, man kann daneben weiterarbeiten oder ein zweites Fenster
+// oeffnen; Groesse unten rechts aenderbar; Klick holt es nach vorn.
+// Doppelklick auf die Titelzeile = zurueck in die Mitte (normal).
+// Position wird je Fenster gemerkt (localStorage). Nur Maus/Stift.
+// Reine Oberflaeche – keine Daten, keine Rechnung betroffen.
+const FensterBeweglich = (() => {
+  const ZONE = 44, KEY = 'mm-fenster-pos';
+  let pos = {}; try { pos = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) { pos = {}; }
+  const frei = [];            // Reihenfolge der freien Overlays (vorne = letztes)
+  let drag = null;
+  const FensterBeweglich_letzt = { t: null, p: null };
+  const speichern = () => { try { localStorage.setItem(KEY, JSON.stringify(pos)); } catch(e) {} };
+  const istOverlay = (el) => {
+    if (!el || el === document.body || el === document.documentElement) return false;
+    if (el.id === 'login-overlay') return false;
+    const cs = getComputedStyle(el);
+    // clientWidth/-Height ohne Scrollbalken (innerWidth zaehlt ihn mit -> Overlay galt sonst nicht als Overlay)
+    const de = document.documentElement;
+    return cs.position === 'fixed' && el.offsetWidth >= de.clientWidth - 4 && el.offsetHeight >= de.clientHeight - 4;
+  };
+  const panelVon = (t) => {
+    let el = t;
+    while (el && el.parentElement) {
+      if (istOverlay(el.parentElement)) return el;
+      el = el.parentElement;
+    }
+    return null;
+  };
+  const schluessel = (ov, p) => (ov.id || ov.className || 'ov') + '>' + (p.id || [...ov.children].indexOf(p));
+  const interaktiv = (t) => !!(t.closest && t.closest('input,select,textarea,button,a,label,[contenteditable],[onclick],.ta-inp,.kdc-dots'));
+  function zOrdnen(){
+    frei.forEach((ov, i) => { ov.style.zIndex = String(61 + Math.min(i, 17)); });
+  }
+  function freiMachen(ov, p){
+    if (!ov._fbOrig) ov._fbOrig = { z: ov.style.zIndex, bg: ov.style.background, pe: ov.style.pointerEvents, ppe: p.style.pointerEvents, rs: p.style.resize, ov: p.style.overflow };
+    ov.style.background = 'transparent';
+    ov.style.pointerEvents = 'none';
+    p.style.pointerEvents = 'auto';
+    p.style.resize = 'both';
+    p.style.overflow = 'auto';
+    p.style.boxShadow = '0 12px 40px rgba(0,0,0,.28)';
+    ov._fbPanel = p;
+    const i = frei.indexOf(ov); if (i >= 0) frei.splice(i, 1);
+    frei.push(ov); zOrdnen();
+  }
+  function normal(ov){
+    const o = ov._fbOrig, p = ov._fbPanel;
+    if (o) { ov.style.zIndex = o.z; ov.style.background = o.bg; ov.style.pointerEvents = o.pe;
+      if (p) { p.style.pointerEvents = o.ppe; p.style.resize = o.rs; p.style.overflow = o.ov; p.style.boxShadow = ''; } }
+    if (p) p.style.translate = '';
+    ov._fbOrig = null; ov._fbPanel = null;
+    const i = frei.indexOf(ov); if (i >= 0) frei.splice(i, 1);
+  }
+  function begrenzen(p, x, y){
+    const r = p.getBoundingClientRect();
+    const bx = r.left - (p._fbX || 0), by = r.top - (p._fbY || 0);   // Grundlage ohne Verschiebung
+    x = Math.min(Math.max(x, 60 - bx - r.width), window.innerWidth - 60 - bx);
+    y = Math.min(Math.max(y, -by), window.innerHeight - 40 - by);
+    return [x, y];
+  }
+  function setzen(p, x, y){ p._fbX = x; p._fbY = y; p.style.translate = x + 'px ' + y + 'px'; }
+  document.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0 || e.pointerType === 'touch') return;
+    const p = panelVon(e.target); if (!p) return;
+    const ov = p.parentElement;
+    if (frei.includes(ov)) { const i = frei.indexOf(ov); frei.splice(i, 1); frei.push(ov); zOrdnen(); }
+    const r = p.getBoundingClientRect();
+    if (e.clientY - r.top > ZONE || interaktiv(e.target)) return;
+    drag = { p, ov, sx: e.clientX, sy: e.clientY, x0: p._fbX || 0, y0: p._fbY || 0, bewegt: false };
+    e.preventDefault();
+  }, true);
+  document.addEventListener('pointermove', (e) => {
+    if (!drag) {
+      // Cursor-Hinweis in der Titelzeile (Panel je Ziel-Element nur einmal suchen)
+      if (e.pointerType === 'touch') return;
+      if (e.target !== FensterBeweglich_letzt.t) { FensterBeweglich_letzt.t = e.target; FensterBeweglich_letzt.p = panelVon(e.target); }
+      const p = FensterBeweglich_letzt.p;
+      if (p) { const r = p.getBoundingClientRect(); p.style.cursor = (e.clientY - r.top <= ZONE && !interaktiv(e.target)) ? 'move' : ''; }
+      return;
+    }
+    const dx = e.clientX - drag.sx, dy = e.clientY - drag.sy;
+    if (!drag.bewegt && Math.abs(dx) + Math.abs(dy) < 4) return;
+    if (!drag.bewegt) { drag.bewegt = true; freiMachen(drag.ov, drag.p); }
+    const [x, y] = begrenzen(drag.p, drag.x0 + dx, drag.y0 + dy);
+    setzen(drag.p, x, y);
+  }, true);
+  document.addEventListener('pointerup', () => {
+    if (drag && drag.bewegt) { pos[schluessel(drag.ov, drag.p)] = [drag.p._fbX, drag.p._fbY]; speichern(); }
+    drag = null;
+  }, true);
+  document.addEventListener('dblclick', (e) => {
+    const p = panelVon(e.target); if (!p) return;
+    const r = p.getBoundingClientRect();
+    if (e.clientY - r.top > ZONE || interaktiv(e.target)) return;
+    setzen(p, 0, 0); p._fbX = 0; p._fbY = 0; p.style.translate = '';
+    p.style.width = ''; p.style.height = '';
+    delete pos[schluessel(p.parentElement, p)]; speichern();
+    normal(p.parentElement);
+  }, true);
+  // Geschlossene Fenster aufraeumen, gemerkte Position beim Oeffnen wiederherstellen
+  setInterval(() => {
+    for (let i = frei.length - 1; i >= 0; i--) {
+      const ov = frei[i];
+      if (!ov.isConnected || getComputedStyle(ov).display === 'none' || getComputedStyle(ov).visibility === 'hidden') normal(ov);
+    }
+    document.querySelectorAll('.mbg.open, .rev-modal-bg.open').forEach(ov => {
+      if (frei.includes(ov) || ov._fbGeprueft) return;
+      ov._fbGeprueft = true;
+      [...ov.children].forEach(p => {
+        const g = pos[schluessel(ov, p)];
+        if (g && (g[0] || g[1])) { freiMachen(ov, p); const [x, y] = begrenzen(p, g[0], g[1]); setzen(p, x, y); }
+      });
+    });
+    document.querySelectorAll('.mbg:not(.open), .rev-modal-bg:not(.open)').forEach(ov => { ov._fbGeprueft = false; });
+  }, 400);
+  return { normal, frei };
+})();
+window.FensterBeweglich = FensterBeweglich;
+
 // ── v194: STAND FUER CLAUDE ───────────────────────────────
 // Wie bei AQT: Admin waehlt einmal einen Ordner (K:\KI Programme\MM\claude),
 // das MM legt dort mm-stand.json ab (nach dem Laden und hoechstens 1x/Minute,
@@ -2100,15 +2235,17 @@ const ClaudeExport = {
         wochentage:wt(r.wochentage), wochenstunden:zahl(wSum(r.wochentage||{})) }));
       return { id:o.id, name:o.name||'', vollname:o.vollname||'', kundennummer:o.kundennummer||'',
         adresse:o.adresse||'', telefon:o.telefon||'', email:o.email||'', kurzinfo:o.kurzinfo||'',
-        status:isEh(o) ? 'ehemalig' : 'aktiv', objektleiter:o.objektleiter||'',
+        status:isEh(o) ? 'ehemalig' : 'aktiv', kunde_bis:String(o.kunde_bis||'').slice(0,10), objektleiter:o.objektleiter||'',   // v223: kunde_bis
         wochenstunden:zahl(rev.length ? rev.reduce((s,r) => s + r.wochenstunden, 0) : wSum(o.wochentage||{})),
         reviere:rev };
     });
     const mitarbeiter = ma.map(m => ({ id:m.id, persnr:m.persnr||'',
       name:(m.nachname||'') + (m.vorname ? ', ' + m.vorname : ''), status:m.status||'',
       objektleiter:m.objektleiter||'', eintritt:m.eintrittsdatum||'', austritt:m.austrittsdatum||'',
+      // v223: einsatz_ab/bis mitliefern – sonst haelt Claude beendete Einsaetze fuer laufend
       objekte:(m.objekte||[]).filter(x => x.kunde).map(x => ({ kunde:x.kunde, revier:x.revier||'',
-        wochenstunden:zahl(wSum(x.wochentage||{})) })) }));
+        wochenstunden:zahl(wSum(x.wochentage||{})),
+        einsatz_ab:String(x.einsatz_ab||'').slice(0,10), einsatz_bis:String(x.einsatz_bis||'').slice(0,10) })) }));
     return { quelle:'MM', version:'v194',
       objektleiter:{ M:'Fr. Grippo', I:'Hr. Incecik', B:'beide' },
       anzahl:{ objekte:objekte.length, mitarbeiter:mitarbeiter.length },
@@ -3258,6 +3395,37 @@ function _objZaehltImMonat(m, o, monatKey){
 // BEWUSST ohne Verstetigung, ohne Fehlzeit-Faktor, ohne Arbeitstage:
 // vergleicht rein was beim Kunden veranschlagt ist gegen was der MA leistet.
 // Aendert NICHTS an oBel() / maOSollMA() – die bleiben fuer die Abrechnung zustaendig.
+// v223 / R4 (Romano 01.12.2026): Langzeitkranke ruhen in der Belegung.
+// Alter Fehler: Stamm-MA krank (z. B. Yilmaz 454, Polizeiinspektion), Ersatz-MA
+// steht im Revier -> Kunde doppelt belegt (rot), MA "ohne Revier". Das Objekt
+// bleibt auf der MA-Karte (Rueckkehr), zaehlt aber nicht, wenn im Monat
+// "KK zahlt ab" gesetzt ist ODER alle seine Arbeitstage des Monats krank sind.
+// Nur Kapazitaetsanzeige – Lohn/DATEV unberuehrt.
+function _maRuhtImMonat(m, mk){
+  if(!m) return false;
+  mk = mk || getAM();
+  const md=((m.monats_daten||{})[mk])||{};
+  if(md.kk_ab_datum && String(md.kk_ab_datum).slice(0,7)<=mk) return true;
+  const ab=m.abwesenheiten||{};
+  const [y,mo]=mk.split('-').map(Number);
+  const tage=new Date(y,mo,0).getDate();
+  const wtU={};
+  (m.objekte||[]).forEach(o=>WT.forEach(t=>{ if((parseFloat((o.wochentage||{})[t])||0)>0) wtU[t]=1; }));
+  const nurMoFr=!Object.keys(wtU).length;
+  let ft=new Set(); try{ ft=new Set(getFeiertageImMonat(mk)); }catch(e){}
+  const KEYS=['So','Mo','Di','Mi','Do','Fr','Sa'];
+  let arbeit=0;
+  for(let d=1; d<=tage; d++){
+    const dt=new Date(y,mo-1,d);
+    const work = nurMoFr ? (dt.getDay()>=1 && dt.getDay()<=5) : !!wtU[KEYS[dt.getDay()]];
+    if(!work) continue;
+    const iso=isoLocal(dt);
+    if(ft.has(iso)) continue;
+    arbeit++;
+    if(ab[iso]!=='krank') return false;
+  }
+  return arbeit>0;
+}
 function oBelW(name, monatKey){
   let t = 0;
   const _mk = monatKey || getAM();
@@ -3265,6 +3433,7 @@ function oBelW(name, monatKey){
     const _gezaehlt = new Set();
     (m.objekte || []).forEach(o => {
       if (o.kunde !== name) return;
+      if (_maRuhtImMonat(m, _mk)) return;   // v223 / R4
       // v148: Objekte mit abgelaufenem einsatz_bis / noch nicht begonnenem
       // einsatz_ab zaehlen nicht mehr mit – sonst bleibt der alte Kunde nach
       // einem Kundenwechsel faelschlich gruen.
@@ -3323,6 +3492,7 @@ const abrMod=m.abrechnungsmodell||'arbeitstage';
 const _gezaehlt=new Set();
 (m.objekte||[]).forEach(o=>{
   if(o.kunde!==name)return;
+  if(_maRuhtImMonat(m,_mk))return;   // v223 / R4
   const _k=o.kunde+'||'+(o.revier||'');
   if(_gezaehlt.has(_k))return; // echtes Duplikat → überspringen
   _gezaehlt.add(_k);
@@ -4634,6 +4804,7 @@ ${(()=>{
   const _maW = mObjekt ? _wtWoSumme(mObjekt.wochentage||{}) : null;
   const _mono = "font-family:'IBM Plex Mono',monospace;font-weight:600";
   if (!_traegtBei) return '<td colspan="3" style="color:var(--muted2);font-size:12px">kein laufender Einsatz</td>';
+  if (!zuRev && _maRuhtImMonat(m, _mkNow)) return '<td colspan="3" style="color:var(--muted);font-size:12px" title="Langzeitkrank: Objekt bleibt für die Rückkehr auf der Karte, zählt aber nicht in der Belegung.">🤒 krank – vertreten, zählt nicht</td>';   // v223 / R4
   if (_kdW === null && _maW === null) return '<td colspan="3" style="color:var(--muted2);font-size:12px">–</td>';
   const _d = Math.round(((_maW||0) - (_kdW||0))*100)/100;
   const _rot = Math.abs(_d) >= 0.01;
@@ -5590,6 +5761,72 @@ function _revierWtProMA(reviere){
   });
   return out;
 }
+// ── v223: STUNDENAENDERUNG IM REVIER MIT STICHTAG + VORSCHAU (Phase 3) ──
+// Alter Fehler: Aenderte man im Kunden-Dialog die Revier-Stunden, schrieb
+// spiegelRevierZuMA die neuen Wochentage beim MA ohne Verlauf (objekte_history).
+// Ohne Verlaufseintrag gilt der neue Stand fuer ALLE Monate – auch rueckwirkend
+// fuer bereits abgerechnete. Im MA-Dialog dagegen wurde archiviert
+// (_archiveObjekteHistory). Zwei Wege, zwei Ergebnisse.
+// Jetzt: vor dem Speichern Vorschau „vorher -> nachher“ je MA, gueltig ab dem
+// aktiven Monat; der alte Stand wird bis zum Vormonat archiviert.
+function _vormonat(mk){ return _mkPlus(mk, -1); }
+function _v223StundenAenderungen(oldName, neueReviere){
+  const neu=_revierWtProMA(neueReviere);
+  const out=[];
+  Object.keys(neu).forEach(maId=>{
+    const m=ma.find(x=>String(x.id)===String(maId));
+    if(!m) return;
+    const ob=(m.objekte||[]).find(x=>x.kunde===oldName);
+    if(!ob) return;   // neu zugeordnet – kein alter Stand, kein Verlauf noetig
+    if(JSON.stringify(_wtNorm(ob.wochentage))===JSON.stringify(_wtNorm(neu[maId]))) return;
+    out.push({ m, ob, altWt:_wtNorm(ob.wochentage), neuWt:_wtNorm(neu[maId]) });
+  });
+  return out;
+}
+function _wtNorm(wt){ const r={}; WT.forEach(t=>{ r[t]=Math.round((parseFloat((wt||{})[t])||0)*100)/100; }); return r; }
+function _v223HistorieSichern(m, altOb, abMk){
+  m.objekte_history=m.objekte_history||[];
+  const bis=_vormonat(abMk);
+  const gleich=h=>h.kunde===altOb.kunde && String(h.revier||'')===String(altOb.revier||'');
+  // schon ein Eintrag, der den Vormonat (oder spaeter) abdeckt -> nichts doppelt anlegen
+  if(m.objekte_history.some(h=>gleich(h) && String(h.gueltig_bis||'')>=bis)) return false;
+  const vorige=m.objekte_history.filter(gleich).sort((a,b)=>String(b.gueltig_bis||'').localeCompare(String(a.gueltig_bis||'')));
+  const e=JSON.parse(JSON.stringify(altOb));
+  e.gueltig_bis=bis;
+  e.gueltig_ab = vorige.length ? _mkPlus(vorige[0].gueltig_bis||'2020-01', 1) : null;
+  m.objekte_history.push(e);
+  return true;
+}
+let _v223AendDaten=null;
+function v223AendOeffnen(kundenName, aenderungen, weiter){
+  const abMk=getAM();
+  const heuteMk=isoLocal(new Date()).slice(0,7);
+  _v223AendDaten={weiter};
+  const zelle='padding:5px 8px;border-bottom:1px solid var(--border)';
+  const fmtWt=wt=>WT.filter(t=>wt[t]).map(t=>t+' '+String(wt[t]).replace('.',',')).join(' · ')||'–';
+  let h='<div style="font-size:13px;margin-bottom:10px">Die neuen Stunden gelten ab <strong>'+_mjMonatTxt(abMk)+'</strong> (aktiver Monat). Bis '+_mjMonatTxt(_vormonat(abMk))+' bleibt der alte Stand erhalten.</div>';
+  if(abMk<heuteMk) h+='<div style="font-size:12px;color:var(--red);font-weight:600;margin-bottom:10px">⚠ Der aktive Monat liegt in der Vergangenheit – die Änderung wirkt rückwirkend. Nur speichern, wenn dieser Monat noch nicht abgerechnet ist. Sonst oben zuerst den richtigen Monat wählen.</div>';
+  if(abMk>heuteMk) h+='<div style="font-size:12px;color:#b45309;margin-bottom:10px">ℹ Der aktive Monat liegt in der Zukunft – bis dahin gilt weiter der alte Stand.</div>';
+  h+='<table style="width:100%;border-collapse:collapse;font-size:12px"><thead><tr style="background:var(--s1)"><th style="'+zelle+';text-align:left">Mitarbeiter</th><th style="'+zelle+';text-align:left">vorher</th><th style="'+zelle+';text-align:left">nachher</th><th style="'+zelle+';text-align:right">h/Wo</th></tr></thead><tbody>';
+  aenderungen.forEach(a=>{
+    const s0=Math.round(wSum(a.altWt)*100)/100, s1=Math.round(wSum(a.neuWt)*100)/100;
+    h+='<tr><td style="'+zelle+'"><strong>'+_kdEsc(a.m.nachname+(a.m.vorname?', '+a.m.vorname:''))+'</strong></td>'
+      +'<td style="'+zelle+';color:var(--muted)">'+fmtWt(a.altWt)+'</td><td style="'+zelle+'">'+fmtWt(a.neuWt)+'</td>'
+      +'<td style="'+zelle+';text-align:right;font-family:\'IBM Plex Mono\',monospace;white-space:nowrap">'+String(s0).replace('.',',')+' → <b style="color:'+(s1>s0?'var(--green)':'var(--red)')+'">'+String(s1).replace('.',',')+'</b></td></tr>';
+  });
+  h+='</tbody></table><div style="font-size:11px;color:var(--muted);margin-top:8px">Die Stunden werden beim Kunden (Revier) und beim Mitarbeiter gleich eingetragen.</div>';
+  document.getElementById('v223aend-titel').textContent='🕒 Stundenänderung bei '+kundenName;
+  document.getElementById('v223aend-body').innerHTML=h;
+  document.getElementById('v223aendbg').classList.add('open');
+}
+function v223AendAbbrechen(){ document.getElementById('v223aendbg').classList.remove('open'); _v223AendDaten=null; setSyncState('ok','Speichern abgebrochen'); }
+function v223AendOk(){
+  const d=_v223AendDaten; _v223AendDaten=null;
+  document.getElementById('v223aendbg').classList.remove('open');
+  if(d && d.weiter) d.weiter();
+}
+window.v223AendAbbrechen=v223AendAbbrechen; window.v223AendOk=v223AendOk;
+
 function spiegelRevierZuMA(o, alteReviere){
   const neu=_revierWtProMA(o.reviere);
   const geaendert=[], angelegt=[], verwaist=[];
@@ -5621,7 +5858,7 @@ function spiegelRevierZuMA(o, alteReviere){
   return {geaendert, angelegt, verwaist};
 }
 
-function saveObj(_uebergabe){
+function saveObj(_uebergabe, _stdBestaetigt){
 if(!canEditKunden())return;
 const name=document.getElementById('of-n').value.trim();
 if(!name){alert('Name ist Pflichtfeld!');return;}
@@ -5635,6 +5872,12 @@ existingReviere.forEach((r,ri)=>{ if(!r.rid) r.rid=(_alteReviere[ri]&&_alteRevie
 if(!_uebergabe){
   const _w=_revierWechsel(_alteReviere, existingReviere, (oldObj&&oldObj.name)||name);   // v187: Kundenname fuer Stichtag-Vorschlag
   if(_w.length){ uebOeffnen(name, _w, (d)=>saveObj(d)); return; }
+}
+// v223: Stundenaenderung bei zugeordneten MA -> Vorschau + Stichtag (aktiver Monat)
+const _v223Aend = _v223StundenAenderungen((oldObj&&oldObj.name)||name, existingReviere);
+if(_v223Aend.length && !_stdBestaetigt){
+  v223AendOeffnen(name, _v223Aend, ()=>saveObj(_uebergabe||null, true));
+  return;
 }
 // wochentage aus erstem Revier-Block (falls vorhanden), sonst leer
 const firstRev = existingReviere[0];
@@ -5677,8 +5920,12 @@ if(kdIdx >= 0){
 }
 // v160: erst die Stichtage setzen, dann die Stunden spiegeln
 const _uebMA = _uebergabe ? _uebAnwenden(o.name, _uebergabe) : [];
+// v223: alten Stand bis zum Vormonat sichern, BEVOR gespiegelt wird
+const _v223Hist = [];
+_v223Aend.forEach(a=>{ if(_v223HistorieSichern(a.m, a.ob, getAM())) _v223Hist.push(a.m); });
 // v159: Revier-Stunden in die betroffenen Mitarbeiter uebertragen
 const _spiegel = spiegelRevierZuMA(o, _alteReviere);
+_v223Hist.forEach(m=>{ if(_spiegel.geaendert.indexOf(m)<0) _spiegel.geaendert.push(m); });
 _uebMA.forEach(m=>{ if(_spiegel.geaendert.indexOf(m)<0) _spiegel.geaendert.push(m); });
 // Alphabetisch halten
 kunden.sort((a,b)=>(a.kurzname||a.vollname||a.name||'').localeCompare(b.kurzname||b.vollname||b.name||'','de'));
@@ -6729,7 +6976,8 @@ document.getElementById('f-vn').value=m.vorname||'';
 document.getElementById('f-nn').value=m.nachname||'';
 document.getElementById('f-tel').value=m.telefon||'';
 document.getElementById('f-email').value=m.email||'';
-document.getElementById('mam-f-ol').value=m.objektleiter||'M';
+// v223: keine stille Vorgabe 'M' mehr (Fall Incecik Memet 30.11.2026). OL = eigenes Kuerzel, Admin muss waehlen.
+document.getElementById('mam-f-ol').value=m.objektleiter||(isOL()?(_currentKuerzel||''):'');
 document.getElementById('f-ein').value=m.eintrittsdatum||'';
 document.getElementById('f-aus').value=m.austrittsdatum||'';
 document.getElementById('f-urltage').value=m.urlaub_jahres||calcUrlaubTage(m);
@@ -6938,6 +7186,11 @@ document.getElementById('ma-objs').innerHTML=mao.map((o,i)=>{
   const pct=kapW>0?Math.round(belNeuW/kapW*100):0;
   const hc=kapW>0&&Math.abs(diffW)>=0.01?'kh-o':kapW>0?'kh-ok':'kh-n';
   const locked=isVerstetigt;
+  // v223: steht der MA bei diesem Kunden in einem Revier, kommen die Stunden NUR von dort
+  // (eine Quelle). Aendern im Kunden-Dialog -> Vorschau + Stichtag. Kunden ohne Revier
+  // (Bedarfskunden, z. B. Stadt Alzenau) bleiben hier frei editierbar.
+  const _revO = (eMAid && o.kunde) ? obj.find(x=>x.name===o.kunde && !isEh(x)) : null;
+  const revLock = !!(_revO && (_revO.reviere||[]).some(r=>String(r.maId)===String(eMAid)));
   const lohnMonat=o.stundenlohn?'€ '+Math.round(sollM*parseFloat(o.stundenlohn)*100)/100:'–';
   const kundeChip = o.kunde
     ? `<div style="margin-top:6px"><span onclick="openOMfromMAM('${o.kunde.replace(/'/g,"\\'")}') " title="Kunden-Modal öffnen" style="display:inline-flex;align-items:center;gap:5px;background:var(--acc-l);border:1.5px solid #93c5fd;border-radius:20px;padding:3px 11px 3px 8px;font-size:12px;font-weight:600;color:var(--acc);cursor:pointer;white-space:nowrap">🏢 ${o.kunde} <span style="font-size:10px;opacity:.7">↗</span></span></div>`
@@ -7013,12 +7266,12 @@ ${o.modell==='monatlich'?`<div style="display:flex;align-items:center;gap:10px;m
 <!-- Wochentage kompakt -->
 <div style="margin-bottom:6px">
   <div style="font-size:10px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px">
-    ${o.modell==='14tage'?'Std. pro Einsatz':o.modell==='monatlich'?'Wochentage (gesperrt)':'Std. pro Wochentag'} ${locked?'<span style="color:var(--orange)">🔒 Verstetigt</span>':''}<span class="ol-stunden-hint" style="display:none;color:var(--acc);text-transform:none;letter-spacing:0"> · 🔒 Stunden werden beim Kunden vergeben</span>
+    ${o.modell==='14tage'?'Std. pro Einsatz':o.modell==='monatlich'?'Wochentage (gesperrt)':'Std. pro Wochentag'} ${locked?'<span style="color:var(--orange)">🔒 Verstetigt</span>':''}<span class="ol-stunden-hint" style="display:none;color:var(--acc);text-transform:none;letter-spacing:0"> · 🔒 Stunden werden beim Kunden vergeben</span>${revLock?`<span style="color:var(--acc);text-transform:none;letter-spacing:0"> · 🔒 kommen aus dem Revier – <a href="#" onclick="event.preventDefault();openOMfromMAM(decodeURIComponent('${encodeURIComponent(o.kunde)}'))" style="color:var(--acc)">beim Kunden ändern ↗</a></span>`:''}
   </div>
-  <div style="display:grid;grid-template-columns:repeat(8,1fr);gap:3px" class="${locked||o.modell==='monatlich'?'wt-locked':''}">
+  <div style="display:grid;grid-template-columns:repeat(8,1fr);gap:3px" class="${locked||revLock||o.modell==='monatlich'?'wt-locked':''}">
     ${WT.map(t=>`<div style="text-align:center">
       <div style="font-size:9px;color:var(--muted);margin-bottom:2px;font-weight:600">${t}</div>
-      <input type="text" inputmode="decimal" value="${wt[t]||''}" placeholder="0" data-ol-lock id="mawt-${i}-${t}"
+      <input type="text" inputmode="decimal" value="${wt[t]||''}" placeholder="0" data-ol-lock id="mawt-${i}-${t}" ${revLock?'readonly':''}
         oninput="(function(el){el.value=el.value.replace(',','.');updMAWT(${i});})(this)"
         onblur="updMAWTonBlur(${i})"
         onkeydown="if(event.key==='Enter'){event.preventDefault();this.blur();}"
@@ -8413,6 +8666,11 @@ if(pnr){
 // FIX v89: Datumsprüfung – Austritt darf nicht vor Eintritt liegen
 const _ein = document.getElementById('f-ein').value;
 const _aus = document.getElementById('f-aus').value;
+// v223: Objektleiter ist Pflicht – sonst sieht ihn kein OL
+if(!document.getElementById('mam-f-ol').value){
+  alert('⚠ Bitte den Objektleiter wählen (M – Fr. Grippo oder I – Hr. Incecik).\n\nNur der gewählte Objektleiter sieht den Mitarbeiter.');
+  _saveAbbruch();return;
+}
 if(_ein && _aus && _aus < _ein){
   alert('⚠ Austrittsdatum liegt vor dem Eintrittsdatum!\n\nEintritt: '+_ein+'\nAustritt: '+_aus);
   _saveAbbruch();return;
@@ -11227,6 +11485,64 @@ function _urlaubCheckMA(m, jahr){
            anspruchPausch, atwSchnitt: atwJahr.schnitt, atwWechsel: atwJahr.wechsel, atwTxt: atwJahr.txt };
 }
 
+// ── v223: Minijob – Spielraum und „wieder einsetzbar ab“ (Romano 01.12.2026) ──
+// Das Zeitjahr sind immer die letzten 12 Kalendermonate (calcZeitjahr), es endet
+// nicht am 31.12. Zusatzstunden im Monat F zaehlen in allen Zeitjahren, die F
+// enthalten (F … F+11). Erlaubt ist also hoechstens das Minimum an freiem Betrag
+// ueber diese 12 Fenster. Kuenftige Monate = Regelplan (calcMonatLohn), vergangene
+// = tatsaechlich gebucht (inkl. Sonder- und Vertretungsstunden).
+// Ausnahme Krankheitsvertretung (erhoehte Grenze) wird hier bewusst nicht
+// eingerechnet – die Anzeige ist damit eher vorsichtig.
+function _mkPlus(mk, n){
+  const [y,mo]=mk.split('-').map(Number);
+  const d=new Date(y, mo-1+n, 1);
+  return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');
+}
+function _mjSpielraum(m){
+  const heuteMk=isoLocal(new Date()).slice(0,7);
+  const einMk=m.eintrittsdatum?String(m.eintrittsdatum).slice(0,7):'';
+  const ausMk=m.austrittsdatum?String(m.austrittsdatum).slice(0,7):'';
+  const cache={};
+  const L=mk=>{
+    if(mk in cache) return cache[mk];
+    let v=0;
+    if((!einMk||mk>=einMk) && (!ausMk||mk<=ausMk)){ try{ v=calcMonatLohn(m,mk).lohn||0; }catch(e){ v=0; } }
+    return (cache[mk]=v);
+  };
+  const fenster=G=>{ let s=0; for(let k=-11;k<=0;k++) s+=L(_mkPlus(G,k)); return s; };
+  const frei=F=>{
+    let min=Infinity;
+    for(let i=0;i<12;i++){ const G=_mkPlus(F,i); if(ausMk && G>ausMk) break; min=Math.min(min, MINIJOB_MAX_JAHR-fenster(G)); }
+    return min===Infinity ? MINIJOB_MAX_JAHR : min;
+  };
+  let sl=15; try{ sl=calcMonatLohn(m,heuteMk).sl||15; }catch(e){}
+  const jetzt=frei(heuteMk);
+  let abMk=null, abFrei=0;
+  if(jetzt<sl){
+    for(let i=1;i<=24;i++){
+      const F=_mkPlus(heuteMk,i);
+      if(ausMk && F>ausMk) break;
+      const f=frei(F);
+      if(f>=sl){ abMk=F; abFrei=f; break; }
+    }
+  }
+  const r2=x=>Math.round(x*100)/100, q=x=>Math.floor(Math.max(0,x)/sl*4)/4;
+  return { heuteMk, jetzt:r2(jetzt), std:q(jetzt), sl, abMk, abFrei:r2(abFrei), abStd:q(abFrei), planZuHoch: jetzt<0 && !abMk };
+}
+function _mjMonatTxt(mk){
+  const N=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+  return N[parseInt(mk.slice(5,7))-1]+' '+mk.slice(0,4);
+}
+function _mjSpielraumHtml(m){
+  let r; try{ r=_mjSpielraum(m); }catch(e){ return ''; }
+  const fmt=x=>x.toLocaleString('de-DE',{minimumFractionDigits:0,maximumFractionDigits:0});
+  const stdT=x=>String(x).replace('.',',');
+  if(r.jetzt>=r.sl) return '<span style="color:var(--green)">✓ Zusatzeinsätze im '+_mjMonatTxt(r.heuteMk)+' bis ca. <b>'+stdT(r.std)+' Std.</b> ('+fmt(r.jetzt)+' €)</span>';
+  if(r.abMk) return '<span style="color:var(--red)">🛑 Grenze erreicht – keine Zusatzeinsätze.</span> <span style="color:var(--text2)">Wieder möglich ab <b>'+_mjMonatTxt(r.abMk)+'</b>, dann ca. <b>'+stdT(r.abStd)+' Std.</b> ('+fmt(r.abFrei)+' €)</span>';
+  if(r.planZuHoch) return '<span style="color:var(--red)">🛑 Schon die Regelstunden liegen über der Jahresgrenze – Stunden kürzen.</span>';
+  return '<span style="color:#b45309">⚠ Kein Spielraum für Zusatzeinsätze in den nächsten 24 Monaten.</span>';
+}
+
 // ── v140: Minijob-Monitor als Modal (ersetzt eigenen Reiter) ──────────
 function showMinijobModal(){
   const list = getVisibleMA().filter(m => m.minijob && m.status !== 'Ausgeschieden');
@@ -11271,7 +11587,8 @@ function showMinijobModal(){
         <td style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);white-space:nowrap">${s.zeitjahr.startLabel} – ${s.zeitjahr.endLabel}</td>
         <td><div class="mj-bar"><i style="width:${pct}%;background:${barCol}"></i><b title="85 %-Warnmarke"></b></div>${s.ausnahmeGenutzt?`<div style="font-size:10px;color:#92400e;margin-top:2px">Grenze erhöht: ${fmt(s.jahresGrenze)} € (${s.ausnahmeMonateCount}× Krankheitsvertretung)</div>`:''}</td>
         <td style="text-align:right;font-family:'IBM Plex Mono',monospace;font-size:12px;white-space:nowrap"><b style="color:${pct>=100?'var(--red)':pct>=85?'#b45309':'var(--text)'}">${fmt(s.jahresLohn)}</b> / ${fmt(s.jahresGrenze)}</td>
-      </tr>`;
+      </tr>
+      <tr class="mj-klick" onclick="_dashMAOpen('${m.id}')"><td></td><td colspan="4" style="font-size:12px;padding-top:0">${_mjSpielraumHtml(m)}</td></tr>`;   /* v223 */
 
       // Detailzeile fuer Problem-/Ausnahme-Faelle (Nachweis-Buttons bleiben erhalten)
       let det = '';
@@ -11306,7 +11623,12 @@ function showMinijobModal(){
       }
       return haupt + det;
     }).join('')}</tbody></table></div>
-    <div style="margin-top:12px;font-size:11px;color:var(--muted);line-height:1.6">Zeitjahr läuft ab Eintrittsdatum · Jahresgrenze 7.236 € (bei Krankheitsvertretungs-Ausnahme erhöht) · graue Marke = 85 %-Warnschwelle · Zeile anklicken öffnet den Mitarbeiter.</div>`);
+    <div style="margin-top:12px;font-size:12px;color:var(--text2);line-height:1.6;background:var(--s1);border:1px solid var(--border);border-radius:var(--r);padding:10px 12px">
+      <b>So funktioniert das:</b> Ein Minijobber darf in den <b>letzten 12 Monaten</b> zusammen höchstens <b>7.236 €</b> verdienen (das „Zeitjahr“ läuft mit, es endet nicht am 31.12.).
+      Ein einzelner Monat über 603 € ist erlaubt, solange die 12-Monats-Summe passt (Schwankung). Bei Krankheitsvertretung gilt bis zu 2× im Zeitjahr eine erhöhte Grenze.<br>
+      <b>Zusatzeinsätze:</b> zeigt, wie viele Stunden (Vertretung, Sonderstunden) diesen Monat noch gehen, ohne dass in den nächsten 12 Monaten die Grenze gerissen wird – mit den Regelstunden gerechnet.
+      Ist die Grenze erreicht, steht dort, <b>ab welchem Monat</b> wieder Zusatzeinsätze möglich sind (dann fallen alte Monate aus dem Zeitjahr heraus).<br>
+      Balken: graue Marke = 85 %. Zeile anklicken öffnet den Mitarbeiter.</div>`);
 
   openDashModal('💼 Minijob-Monitor', rows.length + ' aktive Minijobber – Zeitjahr & Grenzen', body);
 }
@@ -11479,6 +11801,7 @@ function renderMinijob() {
           <div style="height:100%;border-radius:6px;background:${barColor};width:${pct}%;transition:width .4s"></div>
         </div>
         ${mjs.ausnahmeGenutzt ? `<div style="font-size:11px;color:#92400e;margin-top:3px">⚠ Jahresgrenze erhöht auf 8.442 € (${mjs.ausnahmeMonateCount}× Krankheitsvertretungs-Ausnahme)</div>` : ''}
+        <div style="font-size:12px;margin-top:6px">${_mjSpielraumHtml(m)}</div>
       </div>
 
       ${ausnahmeRows ? `<div style="margin-bottom:8px"><div style="font-size:11px;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:6px">Ausnahme-Monate</div>${ausnahmeRows}</div>` : ''}
