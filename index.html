@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="MM 2026">
 <meta name="theme-color" content="#1e4fc2">
 <link rel="manifest" id="pwa-manifest">
-<title>MitarbeiterManager v225</title>
+<title>MitarbeiterManager v226</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -1193,7 +1193,7 @@ main{padding:14px 16px}
   </div>
 </div>
 <!-- ── LOCK BANNER ── -->
-<header role="banner"><div class="logo"><div class="logo-mark">👥</div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v225</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
+<header role="banner"><div class="logo"><div class="logo-mark">👥</div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v226</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
 <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
   <div id="sync-bar"><div class="sync-dot" id="sync-dot"></div><span id="sync-text">–</span></div>
   <div class="user-badge" onclick="doLogout()" title="Abmelden"><div class="user-dot"></div><span id="user-name-badge">–</span><span style="color:rgba(255,255,255,.7);font-size:11px">abmelden</span></div>
@@ -1291,7 +1291,7 @@ main{padding:14px 16px}
       <div id="datev-check-list"></div>
       <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px;padding-top:12px;border-top:1px solid var(--border)">
         <button class="btn btn-o" onclick="closeDatevCheck()">Abbrechen</button>
-        <button class="btn btn-o" id="datev-control-btn" onclick="exportDatevControlExcel()" title="Kontroll-Liste (Excel/CSV) für Menschen">📊 Kontroll-Liste</button><button class="btn btn-s" id="datev-export-btn" onclick="doDatevExport()">⬇ DATEV exportieren</button>
+        <button class="btn btn-o" id="datev-control-btn" onclick="_datevKnopf(exportDatevControlExcel)" title="Kontroll-Liste (Excel/CSV) für Menschen">📊 Kontroll-Liste</button><button class="btn btn-s" id="datev-export-btn" onclick="_datevKnopf(doDatevExport)">⬇ DATEV exportieren</button>
       </div>
     </div>
   </div>
@@ -13751,6 +13751,16 @@ function closeDatevCheck() {
   document.getElementById('datev-check-bg').classList.remove('open');
 }
 
+// v226: Fehler beim Export/Kontroll-Liste sichtbar machen. Vorher brach der
+// Knopf still ab (Fall Incecik 11/2026), Romano sah nur "geht nicht".
+async function _datevKnopf(fn) {
+  try { await fn(); }
+  catch (e) {
+    console.error(e);
+    showAlert('Export nicht möglich:\n\n' + (e && e.message ? e.message : String(e)), '#c81e1e');
+  }
+}
+
 function doDatevExport() {
   // v175: Der Export prueft selbst. Frueher verliess er sich auf die Pruefliste,
   // die aber nur anzeigte und nichts verhinderte.
@@ -14878,6 +14888,12 @@ function _ssZielLohnart(m, e, objLAMap, stunden) {
   }
   const grundSet = Array.from(new Set(objLAMap.values()));
   if (grundSet.length === 1) return grundSet[0];
+  // v226: MA ohne Objekte (z. B. Objektleiter Incecik, Sondereinsatz 11/2026)
+  // -> einzige Grundlohnart aus den Stammdaten nehmen statt abbrechen.
+  if (grundSet.length === 0) {
+    const eigene = Array.from(new Set((m.datev_lohnarten||[]).filter(_isGrundLohnart).map(x => String(x).trim())));
+    if (eigene.length === 1) return eigene[0];
+  }
   throw new Error(
     (m.nachname||'?') + ' (Nr. ' + (m.persnr||'-') + '): Sondereinsatz ' +
     (Number(stunden)||0).toFixed(2) + ' Std' +
