@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="MM 2026">
 <meta name="theme-color" content="#1e4fc2">
 <link rel="manifest" id="pwa-manifest">
-<title>MitarbeiterManager v224</title>
+<title>MitarbeiterManager v225</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -1193,7 +1193,7 @@ main{padding:14px 16px}
   </div>
 </div>
 <!-- ── LOCK BANNER ── -->
-<header role="banner"><div class="logo"><div class="logo-mark">👥</div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v224</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
+<header role="banner"><div class="logo"><div class="logo-mark">👥</div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v225</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
 <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
   <div id="sync-bar"><div class="sync-dot" id="sync-dot"></div><span id="sync-text">–</span></div>
   <div class="user-badge" onclick="doLogout()" title="Abmelden"><div class="user-dot"></div><span id="user-name-badge">–</span><span style="color:rgba(255,255,255,.7);font-size:11px">abmelden</span></div>
@@ -2306,6 +2306,7 @@ const ClaudeExport = {
         if (abwesendTage > 0 && !vts.length) hinweise.push('Abwesend ohne Vertretung');
         if (vts.some(v => !v.maId || !v.stunden)) hinweise.push('Vertretung unvollstaendig');
         if (vts.some(v => v.maId && parseFloat(v.stunden) > 0) && !_vtHatFehltage(m, k)) hinweise.push('Vertretung ohne Abwesenheit'); // v201
+        if (vts.some(v => { const vt = v.maId && parseFloat(v.stunden) > 0 ? ma.find(x => x.id === v.maId) : null; return vt && _vtUeberschneidung(m, vt, k).alle; })) hinweise.push('Vertreter selbst abwesend'); // v225
         if (m.minijob) {
           const mj = calcMinijobStatus(m);
           if (!mj.ok || mj.ausnahmeGenutzt) hinweise.push('Minijob-Grenze pruefen');
@@ -9246,7 +9247,7 @@ function renderHeute(){
       <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px">
         ${s.list.map(e=>`<div style="background:${e.grund==='urlaub'?'var(--bbg)':'var(--ybg)'};border:1px solid ${e.grund==='urlaub'?'#93c5fd':'#fcd34d'};border-radius:var(--r);padding:7px 10px;font-size:12px">
           <div style="font-weight:600">${e.abwesend} <span style="font-weight:400;color:var(--muted)">→ ${e.vertreter}</span></div>
-          <div style="color:var(--muted);margin-top:2px">${e.objekt||'–'} · <strong>${e.stunden}h</strong> · ${e.grund==='urlaub'?'🏖 Urlaub':'🤒 Krank'}</div>
+          <div style="color:var(--muted);margin-top:2px">${e.objekt||'–'} · <strong>${e.stunden}h</strong> · ${e.grund==='urlaub'?'🏖 Urlaub':e.grund==='unbezahlt'?'⏸ Unbezahlt':'🤒 Krank'}</div>
         </div>`).join('')}
       </div>
     </div>`;
@@ -10458,14 +10459,14 @@ function _jbSubInhalt(sec, m, D){
       <td style="font-family:'IBM Plex Mono',monospace;white-space:nowrap">${g.datum?_jbDE(g.datum):'<span class="jb-mini">'+_JB_MONK[g.mo]+' (kein Tag)</span>'}</td>
       <td><strong>${_jbEsc(g.fuer)}</strong></td>
       <td>${_jbEsc(g.objekt)||'\u2013'}</td>
-      <td>${g.grund==='krank'?'\ud83e\udd12 krank':g.grund==='urlaub'?'\ud83c\udfd6 urlaub':'\u2013'}</td>
+      <td>${g.grund==='krank'?'\ud83e\udd12 krank':g.grund==='urlaub'?'\ud83c\udfd6 urlaub':g.grund==='unbezahlt'?'\u23f8 unbezahlt':'\u2013'}</td>
       <td class="n">${_jbStd(g.std)} h</td>${darfEur?`<td class="n">${_jbEur(g.betrag)}</td>`:''}</tr>`).join('');
     if (!rowsG) rowsG = `<tr><td colspan="${darfEur?6:5}" class="jb-leer">Keine Vertretungen geleistet.</td></tr>`;
     let rowsE = D.chronikERH.map(v => `<tr>
       <td style="font-family:'IBM Plex Mono',monospace;white-space:nowrap">${v.datum?_jbDE(v.datum):'<span class="jb-mini">'+_JB_MONK[v.mo]+' (kein Tag)</span>'}</td>
       <td><strong>${_jbEsc(v.von)}</strong></td>
       <td>${_jbEsc(v.objekt)||'\u2013'}</td>
-      <td>${v.grund==='krank'?'\ud83e\udd12 krank':v.grund==='urlaub'?'\ud83c\udfd6 urlaub':'\u2013'}</td>
+      <td>${v.grund==='krank'?'\ud83e\udd12 krank':v.grund==='urlaub'?'\ud83c\udfd6 urlaub':v.grund==='unbezahlt'?'\u23f8 unbezahlt':'\u2013'}</td>
       <td class="n">${_jbStd(v.std)} h</td></tr>`).join('');
     if (!rowsE) rowsE = '<tr><td colspan="5" class="jb-leer">Wurde nicht vertreten.</td></tr>';
     return { titel:'Vertretungen', html:`
@@ -12683,7 +12684,10 @@ function renderVtBlock(m, md, _vtMk) {
     if (t === 'krank')  hatKrank  = true;
     if (t === 'urlaub') hatUrlaub = true;
   });
-  _vtAbsTyp = hatKrank ? 'krank' : (hatUrlaub ? 'urlaub' : 'krank');
+  // v225: Grund "unbezahlt" (Romano 02.12.2026, Fall Agca 11/2026: MA war
+  // unbezahlt nicht da, Auswahl kannte nur Krank/Urlaub -> "krank" gewaehlt,
+  // obwohl niemand krank war; zaehlte dann als Krankheitsvertretung).
+  _vtAbsTyp = hatKrank ? 'krank' : (hatUrlaub ? 'urlaub' : 'unbezahlt');
 
   // Bestehende Zeilen: falls kein grund gesetzt, vorbelegen
   _vtData.forEach(vt => { if (!vt.grund) vt.grund = _vtAbsTyp; });
@@ -12705,7 +12709,12 @@ function _renderVtTable() {
   tbody.innerHTML = _vtData.map((ss, i) => {
     const g = ss.grund || _vtAbsTyp;
     const isKrank = g === 'krank';
-    const grundBg = isKrank ? 'background:#fffbeb;border-color:#fcd34d;color:#92400e' : 'background:var(--bbg);border-color:#93c5fd;color:var(--blue)';
+    const isUnbez = g === 'unbezahlt'; // v225
+    const grundBg = isKrank ? 'background:#fffbeb;border-color:#fcd34d;color:#92400e'
+      : isUnbez ? 'background:var(--s2);border-color:var(--border2);color:var(--text2)'
+      : 'background:var(--bbg);border-color:#93c5fd;color:var(--blue)';
+    // v225: Vertreter war selbst abwesend? (Fall Mantik 11/2026)
+    const _sp = ss.maId ? _vtVertreterSperre(ss.maId) : null;
     return '<tr style="border-bottom:1px solid var(--border)">'
       + '<td style="padding:5px 6px"><div class="ta-wrap">'
       // v165: gruen nur noch bei echter Verknuepfung (maId), sonst roter Rahmen
@@ -12719,6 +12728,11 @@ function _renderVtTable() {
       + (!ss.maId && ss.maName
           ? '<div style="font-size:10px;color:var(--red);margin-top:2px;font-weight:600">⚠ Nicht aus der Liste gewählt – zählt nirgends!</div>'
           : '')
+      + (_sp && _sp.alle
+          ? '<div style="font-size:10px;color:var(--red);margin-top:2px;font-weight:600">⚠ War an allen Fehltagen selbst abwesend (' + _sp.text + ') – kann nicht vertreten haben!</div>'
+          : (_sp && _sp.tage.length
+              ? '<div style="font-size:10px;color:#92400e;margin-top:2px">Selbst abwesend am ' + _sp.text + ' – nur andere Tage zählen</div>'
+              : ''))
       + '</td>'
       + '<td style="padding:5px 6px"><div class="ta-wrap">'
       + '<input class="ta-inp' + (ss.objekt?' ta-ok':'') + '" id="vt-obj-inp-' + i + '" placeholder="Objekt (opt.)" value="' + (ss.objekt||'').replace(/"/g,'&quot;') + '" autocomplete="off" style="width:100%"'
@@ -12731,7 +12745,8 @@ function _renderVtTable() {
       + '<td style="padding:5px 6px;text-align:center">'
       + '<select onchange="vtUpdate(' + i + ',\x27grund\x27,this.value)" style="font-size:11px;padding:3px 5px;border:1px solid var(--border);border-radius:5px;font-family:inherit;cursor:pointer;' + grundBg + '">'
       + '<option value="krank"' + (isKrank?' selected':'') + '>🤒 Krank</option>'
-      + '<option value="urlaub"' + (!isKrank?' selected':'') + '>🏖 Urlaub</option>'
+      + '<option value="urlaub"' + (!isKrank && !isUnbez?' selected':'') + '>🏖 Urlaub</option>'
+      + '<option value="unbezahlt"' + (isUnbez?' selected':'') + '>⏸ Unbezahlt</option>'
       + '</select></td>'
       + '<td style="padding:5px 4px;text-align:center"><button class="btn-d btn-sm" onclick="vtRemove(' + i + ')" title="Entfernen">&#x2715;</button></td>'
       + '</tr>';
@@ -12813,18 +12828,57 @@ function vtAddRow() {
   }, 50);
 }
 
+// v225: Vertreter selbst abwesend? (Romano 02.12.2026, Fall Mantik 11/2026:
+// Elena krank am 11.11., als Vertreter Vladimir eingetragen, der am 11.11.
+// selbst Urlaub hatte). Vertretungen haben kein Tagesdatum, deshalb Vergleich
+// ueber die Fehltage des Vertretenen, an denen er Stunden hat:
+// alle = Vertreter fehlt an ALLEN diesen Tagen -> Auswahl gesperrt;
+// nur einige -> Hinweis, Auswahl erlaubt.
+function _vtUeberschneidung(m, vertreter, mk, objekte) {
+  const leer = { tage: [], alle: false, text: '' };
+  if (!m || !vertreter || !mk) return leer;
+  const prefix = mk + '-';
+  const quelle = objekte || m.objekte || [];
+  const dSet = new Set(_vtMarkierteFehltage(m, mk));
+  quelle.forEach(o => (o.unbezahlt_tage_liste || []).map(String).forEach(d => { if (d.startsWith(prefix)) dSet.add(d.slice(0, 10)); }));
+  let D = [...dSet];
+  if (!D.length) return leer;
+  // nur Tage, an denen der Vertretene ueberhaupt Stunden hat (Wochenende o. ae. raus)
+  const mitStd = D.filter(iso => quelle.some(o => _vtTagStdEntry(o, iso, _vt14AktivSet(o, mk)) > 0));
+  if (mitStd.length) D = mitStd;
+  const vAbw = new Set();
+  Object.entries(vertreter.abwesenheiten || {}).forEach(([d, t]) => {
+    if (d.startsWith(prefix) && (t === 'krank' || t === 'urlaub' || t === 'unbezahlt')) vAbw.add(d);
+  });
+  const tage = D.filter(d => vAbw.has(d)).sort();
+  const text = tage.length > 4 ? (tage.length + ' Tagen')
+    : tage.map(d => d.slice(8, 10) + '.' + d.slice(5, 7) + '.').join(', ');
+  return { tage: tage, alle: tage.length > 0 && tage.length === D.length, text: text };
+}
+function _vtVertreterSperre(vertreterId) {
+  const m = eMAid ? ma.find(x => x.id === eMAid) : null;
+  const v = vertreterId ? ma.find(x => x.id === vertreterId) : null;
+  if (!m || !v) return { tage: [], alle: false, text: '' };
+  const _obj = (typeof mao !== 'undefined' && Array.isArray(mao) && mao.length) ? mao : null;
+  return _vtUeberschneidung(m, v, _vtSyncMonat || getAM(), _obj);
+}
 function _vtMAList() {
   return getVisibleMA().filter(x => x.status !== 'Ausgeschieden' && x.id !== eMAid)
     .map(x => {
       const name = x.nachname + (x.vorname ? ', ' + x.vorname : '');
       const pnr  = x.persnr || x.id || '';
+      const sp   = _vtVertreterSperre(x.id); // v225
       return {
         id:     x.id,
         label:  name,
         pnr:    pnr,
-        search: (name + ' ' + pnr).toLowerCase()
+        search: (name + ' ' + pnr).toLowerCase(),
+        gesperrt: sp.alle,
+        hinweis: sp.alle ? 'selbst abwesend' : (sp.tage.length ? 'fehlt am ' + sp.text : '')
       };
-    });
+    })
+    // v225: gesperrte nach hinten
+    .sort((a, b) => (a.gesperrt ? 1 : 0) - (b.gesperrt ? 1 : 0));
 }
 const _WT_KEYS_VT = ['So','Mo','Di','Mi','Do','Fr','Sa'];
 function _vtMarkierteFehltage(m, mk) {
@@ -12993,7 +13047,13 @@ function _vtObjList() {
 
 // Alte Funktionen als Stubs (falls irgendwo noch referenziert)
 function renderVtRows() { _renderVtTable(); }
-function vtPickMA(i,v){_vtData[i].maId=v.id;_vtData[i].maName=v.label;var inp=document.getElementById('vt-ma-inp-'+i);if(inp){inp.value=v.label;inp.className='ta-inp ta-ok';}if(_taCloseTimer){clearTimeout(_taCloseTimer);_taCloseTimer=null;}var drop=document.getElementById('ta-global-drop');if(drop)drop.style.display='none';_taCurrentCb=null;_vtUpdateHint();_vtAutoFlush();}
+function vtPickMA(i,v){
+  // v225: Vertreter, der an allen Fehltagen selbst abwesend ist, nicht auswaehlbar
+  var _sp=_vtVertreterSperre(v.id);
+  if(_sp.alle){if(_taCloseTimer){clearTimeout(_taCloseTimer);_taCloseTimer=null;}var _dr=document.getElementById('ta-global-drop');if(_dr)_dr.style.display='none';_taCurrentCb=null;
+    showAlert(v.label+' ist an diesen Tagen selbst abwesend (Urlaub/Krank/Unbezahlt) und kann nicht vertreten.','#c81e1e');
+    var _in=document.getElementById('vt-ma-inp-'+i);if(_in)_in.value=_vtData[i].maName||'';return;}
+  _vtData[i].maId=v.id;_vtData[i].maName=v.label;var inp=document.getElementById('vt-ma-inp-'+i);if(inp){inp.value=v.label;inp.className='ta-inp ta-ok';}if(_taCloseTimer){clearTimeout(_taCloseTimer);_taCloseTimer=null;}var drop=document.getElementById('ta-global-drop');if(drop)drop.style.display='none';_taCurrentCb=null;_vtUpdateHint();_vtAutoFlush();}
 function vtPickObj(i,v){_vtData[i].objekt=v.id;var _bud=_vtObjBudget(v.id);var _rem=_vtRemaining(v.id,i);
   // v146: Budget > 0 -> Restbudget vorschlagen. Budget 0 (kein Soll auf den
   // Fehltagen) -> Feld leer lassen, aber nicht mehr stillschweigend: der Hinweis
@@ -13110,7 +13170,7 @@ function renderWurdeVertretenVon(m, monatKey) {
   let summe = 0;
   eintraege.forEach(e => {
     summe += e.stunden;
-    const grundTxt = e.grund === 'krank' ? '\ud83e\udd12 Krank' : (e.grund === 'urlaub' ? '\ud83c\udfd6 Urlaub' : '');
+    const grundTxt = e.grund === 'krank' ? '\ud83e\udd12 Krank' : (e.grund === 'urlaub' ? '\ud83c\udfd6 Urlaub' : (e.grund === 'unbezahlt' ? '\u23f8 Unbezahlt' : ''));
     h += '<div style="display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid var(--border);font-size:12px;flex-wrap:wrap">' +
       '<span style="flex:1;color:var(--text2)"><strong>' + e.vertreterName + '</strong>' +
       (e.objekt ? ' \u2013 ' + e.objekt : '') +
@@ -13449,7 +13509,11 @@ function taOpenFor(inputEl, list, onPick) {
       const badge = item.pnr
         ? `<span style="float:right;font-size:10px;color:var(--muted);font-family:'IBM Plex Mono',monospace;margin-left:6px">${item.pnr}</span>`
         : '';
-      return `<div class="ta-item" data-idx="${idx}">${badge}${item.label}</div>`;
+      // v225: gesperrte Eintraege grau + Hinweis (Auswahl blockt vtPickMA)
+      const hw = item.hinweis
+        ? `<div style="font-size:10px;color:${item.gesperrt ? 'var(--red)' : '#92400e'}">${item.gesperrt ? '⛔ ' : ''}${item.hinweis}</div>`
+        : '';
+      return `<div class="ta-item" data-idx="${idx}"${item.gesperrt ? ' style="opacity:.5"' : ''}>${badge}${item.label}${hw}</div>`;
     }).join('');
   }
   drop.style.display = 'block';
@@ -13495,7 +13559,11 @@ function taFilter(inpId_or_dropId, q, list, onPick) {
       const badge = item.pnr
         ? `<span style="float:right;font-size:10px;color:var(--muted);font-family:'IBM Plex Mono',monospace;margin-left:6px">${item.pnr}</span>`
         : '';
-      return `<div class="ta-item" data-idx="${idx}">${badge}${item.label}</div>`;
+      // v225: gesperrte Eintraege grau + Hinweis (Auswahl blockt vtPickMA)
+      const hw = item.hinweis
+        ? `<div style="font-size:10px;color:${item.gesperrt ? 'var(--red)' : '#92400e'}">${item.gesperrt ? '⛔ ' : ''}${item.hinweis}</div>`
+        : '';
+      return `<div class="ta-item" data-idx="${idx}"${item.gesperrt ? ' style="opacity:.5"' : ''}>${badge}${item.label}${hw}</div>`;
     }).join('');
   }
   drop.style.display = 'block';
@@ -13603,6 +13671,10 @@ function openDatevCheck() {
     // v201: Vertretung ohne Abwesenheit kostet doppelt (Vertreter + voller Lohn)
     if (vts.some(v => v.maId && parseFloat(v.stunden) > 0) && !_vtHatFehltage(m, getAM())) {
       problems.push('Vertretung ohne Abwesenheit'); status = 'err';
+    }
+    // v225: Vertreter war an allen Fehltagen selbst abwesend
+    if (vts.some(v => { const vt = v.maId && parseFloat(v.stunden) > 0 ? ma.find(x => x.id === v.maId) : null; return vt && _vtUeberschneidung(m, vt, getAM()).alle; })) {
+      problems.push('Vertreter selbst abwesend'); status = 'err';
     }
 
     // Minijob-Ausnahme-Prüfung
