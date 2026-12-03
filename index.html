@@ -1468,6 +1468,16 @@ svg.ico-fill{fill:currentColor;stroke-width:0;width:.75em;height:.75em;vertical-
   .mkal{border:1px solid #e2e8f0!important;border-radius:6px!important;box-shadow:none!important}
   .mk-d.u,.mk-d.k,.mk-d.ub,.mk-d.we,.mk-d.ft,.jb-lg,.jb-dot,.jb-zfehlt{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+/* v234: Pausen im Kundenformular */
+.kp-liste{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
+.kp-chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;background:var(--obg);border:1px solid var(--obd);color:var(--orange);border-radius:6px;padding:3px 8px}
+.kp-chip.alt{background:var(--s1);border-color:var(--border);color:var(--muted)}
+.kp-chip button{background:none;border:none;cursor:pointer;color:inherit;font-size:14px;line-height:1;padding:0}
+.kp-leer{font-size:12px;color:var(--muted)}
+.kp-neu{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.kp-neu input[type=date]{width:auto}
+.kp-neu span{font-size:12px;color:var(--muted)}
+.kp-hint{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.45;text-transform:none;letter-spacing:0}
 /* v234: DATEV-Prüfliste – Probelauf und Meldungen */
 #datev-vorab{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
 .dv-box{border:1px solid var(--border);border-radius:var(--r);padding:10px 12px;font-size:12.5px;line-height:1.55}
@@ -1698,7 +1708,7 @@ svg.ico-fill{fill:currentColor;stroke-width:0;width:.75em;height:.75em;vertical-
   </div>
 </div>
 </main><div class="mbg" id="ombg" role="dialog" aria-modal="true" aria-label="Kunden-Details" style="z-index:var(--z-modal)">
-<div class="modal md"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;border-bottom:1px solid var(--border);padding-bottom:14px"><div class="mtitle" style="margin:0;border:none;padding:0" id="omtitle">🏢 Kunde / Objekt</div><button type="button" onclick="v224EigenesFenster('kd')" title="In eigenem Browserfenster öffnen – lässt sich auf einen zweiten Bildschirm ziehen" style="margin-left:auto;margin-right:8px;background:var(--s1);border:1px solid var(--border);border-radius:8px;padding:5px 10px;font-size:12px;cursor:pointer;font-family:inherit">⧉ Eigenes Fenster</button><button onclick="closeOMandReturn()" style="background:var(--s1);border:1px solid var(--border);border-radius:8px;width:32px;height:32px;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;color:var(--muted);flex-shrink:0" title="Schließen">✕</button></div><div class="fg2"><div class="fg full"><label>Kurzname *</label><input id="of-n" placeholder="z.B. Conti, Bock..."></div><div class="fg full"><label>Vollständiger Name</label><input id="of-vn" placeholder="Firma GmbH & Co. KG"></div><div class="fg"><label>Kundennummer</label><input id="of-nr" placeholder="12345"></div><div class="fg"><label>Status</label><select id="of-s"><option value="aktiv">Aktiver Kunde</option><option value="ehemalig">Ehemaliger Kunde</option></select></div><div class="fg"><label>Objektleiter (Sichtbarkeit)</label><select id="of-ol"><option value="B">Beide (M + I)</option><option value="M">M – Grippo</option><option value="I">I – Incecik</option></select></div><div class="fg full"><label>Adresse</label><input id="of-adr" placeholder="Straße, PLZ Ort"></div><div class="fg"><label>Telefon</label><input id="of-tel" placeholder="06023..."></div><div class="fg"><label>E-Mail</label><input id="of-em" placeholder="info@..."></div><div class="fg full"><label>Kurzinfo / Notiz</label><textarea id="of-info" rows="2" placeholder="z.B. 2× Woche à 1,75h, Ansprechpartner..."></textarea></div><div class="fg"><label>Kostenstelle (DATEV)</label><input id="of-kst" placeholder="z.B. 100, 200..."></div><div class="fg"><label>Schule (Ferien Bayern)</label><label style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--text2);margin-top:6px;cursor:pointer"><input type="checkbox" id="of-schule" style="width:auto;margin:0"> Schulferien im Mitarbeiterkalender grün zeigen</label></div></div><div class="sh">📅 Wöchentliche Reinigungsstunden</div>
+<div class="modal md"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;border-bottom:1px solid var(--border);padding-bottom:14px"><div class="mtitle" style="margin:0;border:none;padding:0" id="omtitle">🏢 Kunde / Objekt</div><button type="button" onclick="v224EigenesFenster('kd')" title="In eigenem Browserfenster öffnen – lässt sich auf einen zweiten Bildschirm ziehen" style="margin-left:auto;margin-right:8px;background:var(--s1);border:1px solid var(--border);border-radius:8px;padding:5px 10px;font-size:12px;cursor:pointer;font-family:inherit">⧉ Eigenes Fenster</button><button onclick="closeOMandReturn()" style="background:var(--s1);border:1px solid var(--border);border-radius:8px;width:32px;height:32px;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;color:var(--muted);flex-shrink:0" title="Schließen">✕</button></div><div class="fg2"><div class="fg full"><label>Kurzname *</label><input id="of-n" placeholder="z.B. Conti, Bock..."></div><div class="fg full"><label>Vollständiger Name</label><input id="of-vn" placeholder="Firma GmbH & Co. KG"></div><div class="fg"><label>Kundennummer</label><input id="of-nr" placeholder="12345"></div><div class="fg"><label>Status</label><select id="of-s"><option value="aktiv">Aktiver Kunde</option><option value="ehemalig">Ehemaliger Kunde</option></select></div><div class="fg"><label>Objektleiter (Sichtbarkeit)</label><select id="of-ol"><option value="B">Beide (M + I)</option><option value="M">M – Grippo</option><option value="I">I – Incecik</option></select></div><div class="fg full"><label>Adresse</label><input id="of-adr" placeholder="Straße, PLZ Ort"></div><div class="fg"><label>Telefon</label><input id="of-tel" placeholder="06023..."></div><div class="fg"><label>E-Mail</label><input id="of-em" placeholder="info@..."></div><div class="fg full"><label>Kurzinfo / Notiz</label><textarea id="of-info" rows="2" placeholder="z.B. 2× Woche à 1,75h, Ansprechpartner..."></textarea></div><div class="fg"><label>Kostenstelle (DATEV)</label><input id="of-kst" placeholder="z.B. 100, 200..."></div><div class="fg"><label>Schule (Ferien Bayern)</label><label style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--text2);margin-top:6px;cursor:pointer"><input type="checkbox" id="of-schule" style="width:auto;margin:0"> Schulferien im Mitarbeiterkalender grün zeigen</label></div><div class="fg full"><label>Pause – unbezahlt (z. B. Winter)</label><div id="of-pausen" class="kp-liste"></div><div class="kp-neu"><input type="date" id="of-pause-von" aria-label="Pause von"><span>bis</span><input type="date" id="of-pause-bis" aria-label="Pause bis"><button type="button" class="btn btn-o btn-sm" onclick="kdPauseAdd()">+ Pause eintragen</button></div><div class="kp-hint">Gilt für alle Mitarbeiter dieses Objekts: Die Stunden fallen in der Zeit weg, Verstetigte erscheinen in der DATEV-Prüfliste unter „Ans Lohnbüro melden“. Wirkt erst nach dem Speichern.</div></div></div><div class="sh">📅 Wöchentliche Reinigungsstunden</div>
 <!-- Versteckte Felder für Rückwärtskompatibilität mit saveObj() -->
 <input type="hidden" id="omgw-revier">
 <input type="hidden" id="omgw-ma-inp">
@@ -4609,12 +4619,47 @@ function _schulRegelTage(o, monatKey, wochentage, m) {
   } catch (e) {}
   return out;
 }
-// Alle unbezahlten Tage eines Objekts im Monat: angeklickt + Schul-Regel
+// v234: Pausen eines Kunden (obj[].pausen = [{von:'YYYY-MM-DD', bis:'YYYY-MM-DD'}]), z. B. Winterpause.
+// Romano 03.12.2026: Pause ist unbezahlt und gilt für alle Mitarbeiter des Objekts.
+function _kdPausen(name) {
+  const k = (typeof obj !== 'undefined' && Array.isArray(obj)) ? obj.find(x => x.name === name) : null;
+  return (k && Array.isArray(k.pausen)) ? k.pausen.filter(p => p && p.von && p.bis && p.von <= p.bis) : [];
+}
+// Pausentage dieses Objekts im Monat, nur Tage mit Stunden (Feiertage eingeschlossen),
+// nur im Einsatzzeitraum und zwischen Eintritt und Austritt.
+function _objPauseTage(o, monatKey, wochentage, m) {
+  const out = [];
+  try {
+    if (!o || !o.kunde) return out;
+    const P = _kdPausen(o.kunde);
+    if (!P.length) return out;
+    const mk = String(monatKey || getAM()).slice(0, 7);
+    const [y, mo] = mk.split('-').map(Number);
+    if (!y || !mo) return out;
+    const wt = wochentage || o.wochentage || {};
+    const keys = ['So','Mo','Di','Mi','Do','Fr','Sa'];
+    const n = new Date(y, mo, 0).getDate();
+    for (let d = 1; d <= n; d++) {
+      const iso = mk + '-' + String(d).padStart(2, '0');
+      if (!P.some(p => iso >= String(p.von).slice(0, 10) && iso <= String(p.bis).slice(0, 10))) continue;
+      // Feiertage zählen mit: in einer unbezahlten Pause gibt es auch keinen Feiertagslohn
+      // (Soll enthält Feiertage, siehe calcWochentagStunden). Anders als bei der Schul-Regel.
+      if (!((parseFloat(wt[keys[new Date(y, mo - 1, d).getDay()]]) || 0) > 0)) continue;
+      if (!_tagImEinsatz(o, iso)) continue;
+      if (m && m.eintrittsdatum && iso < String(m.eintrittsdatum).slice(0, 10)) continue;
+      if (m && m.austrittsdatum && iso > String(m.austrittsdatum).slice(0, 10)) continue;
+      out.push(iso);
+    }
+  } catch (e) {}
+  return out;
+}
+// Alle unbezahlten Tage eines Objekts im Monat: angeklickt + Schul-Regel + Pause des Kunden (v234)
 function _objUnbezTage(o, monatKey, wochentage, m) {
   const mk = String(monatKey || getAM()).slice(0, 7);
   const set = new Set(((o && o.unbezahlt_tage_liste) || [])
     .map(s => String(s || '').slice(0, 10)).filter(d => d.slice(0, 7) === mk));
   _schulRegelTage(o, mk, wochentage, m).forEach(d => set.add(d));
+  _objPauseTage(o, mk, wochentage, m).forEach(d => set.add(d));
   return set;
 }
 
@@ -5564,6 +5609,7 @@ document.getElementById('of-em').value=o.email||'';
 document.getElementById('of-info').value=o.kurzinfo||'';
 document.getElementById('of-kst').value=o.kostenstelle||'';
 { const _sc=document.getElementById('of-schule'); if(_sc) _sc.checked=!!o.schule; }   // v203
+_ofPausen = ((o && o.pausen) || []).map(p => ({ ...p })); kdPauseRender();   // v234
 const omgwRev=document.getElementById('omgw-revier');if(omgwRev)omgwRev.value=o.global_revier||'';
 const bw=document.getElementById('obel-wrap');
 if(id){
@@ -6224,6 +6270,7 @@ kundennummer:document.getElementById('of-nr').value.trim(),adresse:document.getE
 telefon:document.getElementById('of-tel').value.trim(),email:document.getElementById('of-em').value.trim(),
 kurzinfo:document.getElementById('of-info').value.trim(),kostenstelle:document.getElementById('of-kst').value.trim(),
 schule:!!(document.getElementById('of-schule')&&document.getElementById('of-schule').checked),   // v203: Schul-Kunde, Ferien Bayern gruen
+pausen:_ofPausen.map(p => ({ ...p })),   // v234: Objekt-Pause (unbezahlt)
 notiz:'',wochentage:wt,aktiv:st==='aktiv',status:st,objektleiter:(document.getElementById('of-ol')?document.getElementById('of-ol').value:'B')||'B',
 global_revier:firstRev?firstRev.name||'':'',
 global_maId:firstRev?firstRev.maId||'':'',
@@ -7631,7 +7678,8 @@ document.getElementById('ma-objs').innerHTML=mao.map((o,i)=>{
   const _unbN = (o.unbezahlt_tage_liste||[]).length;
   const _flags = [locked ? 'verstetigt' : '', revLock ? 'aus Revier' : '', o.nachtarbeit ? 'Nacht' : '',
     o.einsatz_ab ? 'ab ' + _dm(o.einsatz_ab) : '', o.einsatz_bis ? 'bis ' + _dm(o.einsatz_bis) : '',
-    _unbN ? _unbN + ' unbez.' : ''].filter(Boolean);
+    _unbN ? _unbN + ' unbez.' : '',
+    ..._kdPausen(o.kunde).filter(p => p.bis >= isoLocal(new Date())).sort((a, b) => a.von.localeCompare(b.von)).slice(0, 1).map(p => 'Pause ' + _dm(p.von) + '–' + _dm(p.bis))].filter(Boolean);   // v234
   const _mehrHinw = [o.nachtarbeit ? 'Nachtarbeit' : '', (o.einsatz_ab||o.einsatz_bis) ? 'Einsatz ab/bis gesetzt' : '', _unbN ? 'unbezahlte Tage' : ''].filter(Boolean).join(' · ');
   return `<div class="obj-row${_offen?' offen':''}">
 <div class="obj-kurz" onclick="maoToggle(${i})" title="Einzelheiten auf-/zuklappen">
@@ -9317,6 +9365,7 @@ function _kuerzungsListe(monatKey) {
       if (t === 'unbezahlt' && d.startsWith(mk + '-')) tage.add(d);
     });
     (m.objekte||[]).forEach(o => _objUnbezTage(o, mk, null, m).forEach(d => tage.add(d)));   // v208: + Schul-Regel, v213
+    const _pauseT = new Set(); (m.objekte||[]).forEach(o => _objPauseTage(o, mk, null, m).forEach(d => _pauseT.add(d)));   // v234
 
     // Sollstunden: voll (ohne Abzuege) und nach Abzug
     let sollVoll = 0;
@@ -9350,7 +9399,7 @@ function _kuerzungsListe(monatKey) {
 
     // Grund, warum keine Stunden anfallen
     let grund = '';
-    if (tage.size > 0) grund = 'unbezahlte Tage';
+    if (tage.size > 0) grund = [...tage].every(d => _pauseT.has(d)) ? 'Objekt pausiert' : 'unbezahlte Tage';   // v234
     else if (!(m.objekte||[]).length) grund = 'kein Objekt zugeordnet';
     else if (sollVoll <= 0) grund = 'keine Wochenstunden';
     else grund = 'kein Einsatz im Monat';
@@ -12996,6 +13045,33 @@ function _datevVorabHtml() {
       ${melden.length > 1 ? `<div style="margin-top:4px">Summe: <b>−${eur(kz.summeMelden)}</b></div>` : ''}</div>`;
   }
   return h;
+}
+
+// v234: Pausen im Kundenformular
+var _ofPausen = [];
+function kdPauseRender() {
+  const box = document.getElementById('of-pausen');
+  if (!box) return;
+  const dt = d => String(d).slice(8, 10) + '.' + String(d).slice(5, 7) + '.' + String(d).slice(0, 4);
+  const heute = isoLocal(new Date());
+  box.innerHTML = _ofPausen.length
+    ? _ofPausen.map((p, i) => `<span class="kp-chip${p.bis < heute ? ' alt' : ''}">${dt(p.von)} – ${dt(p.bis)}${p.bis < heute ? ' · vorbei' : (p.von <= heute ? ' · läuft' : '')}<button type="button" onclick="kdPauseDel(${i})" title="Pause löschen">×</button></span>`).join('')
+    : '<span class="kp-leer">Keine Pause eingetragen.</span>';
+}
+function kdPauseAdd() {
+  const v = document.getElementById('of-pause-von').value, b = document.getElementById('of-pause-bis').value;
+  if (!v || !b) { showAlert('Bitte Beginn und Ende der Pause eintragen.', '#c81e1e'); return; }
+  if (b < v) { showAlert('Das Ende liegt vor dem Beginn.', '#c81e1e'); return; }
+  if (_ofPausen.some(p => !(b < p.von || v > p.bis))) { showAlert('Diese Zeit überschneidet sich mit einer schon eingetragenen Pause.', '#c81e1e'); return; }
+  _ofPausen.push({ von: v, bis: b, angelegt_am: new Date().toISOString(), angelegt_von: _currentUser || '' });
+  _ofPausen.sort((a, c) => a.von.localeCompare(c.von));
+  document.getElementById('of-pause-von').value = ''; document.getElementById('of-pause-bis').value = '';
+  kdPauseRender();
+}
+function kdPauseDel(i) {
+  const p = _ofPausen[i]; if (!p) return;
+  if (p.von < isoLocal(new Date()) && !confirm('Diese Pause hat schon begonnen. Löschen ändert auch die Stunden vergangener Monate. Trotzdem löschen?')) return;
+  _ofPausen.splice(i, 1); kdPauseRender();
 }
 
 // v226: Fehler beim Export/Kontroll-Liste sichtbar machen. Vorher brach der
