@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="MM 2026">
 <meta name="theme-color" content="#ffffff">
 <link rel="manifest" id="pwa-manifest">
-<title>MitarbeiterManager v234</title>
+<title>MitarbeiterManager v236</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -1586,6 +1586,11 @@ svg.ico-fill{fill:currentColor;stroke-width:0;width:.75em;height:.75em;vertical-
     <div class="login-fg"><label>Passwort</label>
       <input class="login-inp" id="li-pw" type="password" placeholder="••••••••" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLoginUI()">
     </div>
+    <!-- v236: zweite Bestaetigung, nur sichtbar, wenn fuer den Zugang ein Handy verbunden ist -->
+    <div class="login-fg" id="li-code-fg" style="display:none"><label for="li-code">Code aus der Handy-App</label>
+      <input class="login-inp" id="li-code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6 Ziffern" onkeydown="if(event.key==='Enter')doLoginUI()">
+      <button type="button" onclick="_codeAbbrechen()" style="background:none;border:0;padding:10px 0 0;color:var(--muted);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer">Mit einem anderen Zugang anmelden</button>
+    </div>
     <button class="login-btn" onclick="doLoginUI()">Anmelden <i data-lucide="arrow-right"></i></button>
     <div class="login-err" id="li-err"></div>
   </div>
@@ -1603,7 +1608,7 @@ svg.ico-fill{fill:currentColor;stroke-width:0;width:.75em;height:.75em;vertical-
   </div>
 </div>
 <!-- ── LOCK BANNER ── -->
-<header role="banner"><div class="logo"><div class="logo-mark"><i data-lucide="users"></i></div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v234</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
+<header role="banner"><div class="logo"><div class="logo-mark"><i data-lucide="users"></i></div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v236</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
 <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
   <div id="sync-bar"><div class="sync-dot" id="sync-dot"></div><span id="sync-text">–</span></div>
   <div class="user-badge" onclick="doLogout()" title="Abmelden"><div class="user-dot"></div><span id="user-name-badge">–</span><span class="ub-out" style="font-size:11px"><i data-lucide="log-out" style="width:13px;height:13px"></i>abmelden</span></div>
@@ -2298,13 +2303,41 @@ if (!window.supabase || !window.supabase.createClient) {
     + '</div>';
   throw new Error('Supabase SDK nicht geladen (CDN).');
 }
+// ── v236: GEMEINSAME ANMELDUNG MIT DEM DASHBOARD (Romano 22.12.2026) ──
+// Wer ein Handy als zweite Bestaetigung verbunden hat (passiert im Online-Dashboard), gibt hier nach dem Passwort den Code ein.
+// Diese Sitzung (Stufe „aal2“) liegt dann im localStorage und gilt fuer MM, Dashboard und Winterdienst zusammen:
+// einmal anmelden, einmal abmelden, automatisch abgemeldet nach 30 Min. ohne Bedienung bzw. 10 Std.
+// Alle anderen (Objektleitungen, wer kein Handy verbunden hat) bleiben wie bis v235: Sitzung nur in diesem Tab, keine
+// automatische Abmeldung. Gegenstueck: Dashboard\online\sitz.js – Schluessel, Zeiten und Sperre dort und hier gleich halten!
+const SITZ_KEY = 'acs_sitz', SITZ_AKTIV = 'acs_sitz_aktiv', SITZ_SEIT = 'acs_sitz_seit';
+const SITZ_RUHE = 30*60000, SITZ_HOECHSTENS = 10*3600000, SITZ_WARNUNG = 2*60000;
+const _sitzStufe = roh => { try { return JSON.parse(atob(JSON.parse(roh).access_token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))).aal || ''; } catch(e) { return ''; } };
+const _sitzRest = () => Math.min((+localStorage.getItem(SITZ_AKTIV)||0) + SITZ_RUHE, (+localStorage.getItem(SITZ_SEIT)||0) + SITZ_HOECHSTENS) - Date.now();
+const _sitzWeg = () => [SITZ_KEY, SITZ_AKTIV, SITZ_SEIT].forEach(k => localStorage.removeItem(k));
+// Hat dieser Tab eine eigene Sitzung, gilt nur sie: sonst wuerde ein offener Tab der Objektleitung auf Romanos Zugang umspringen
+const _sitzGemeinsam = () => !sessionStorage.getItem(SITZ_KEY) && !!localStorage.getItem(SITZ_KEY);
+const sitzSpeicher = {
+  getItem: k => sessionStorage.getItem(k) || localStorage.getItem(k),
+  setItem(k, v){
+    if (k !== SITZ_KEY || _sitzStufe(v) !== 'aal2') { sessionStorage.setItem(k, v); return; }
+    if (!localStorage.getItem(SITZ_KEY)) { localStorage.setItem(SITZ_SEIT, Date.now()); localStorage.setItem(SITZ_AKTIV, Date.now()); }
+    localStorage.setItem(k, v); sessionStorage.removeItem(k);
+  },
+  removeItem(k){ if (k === SITZ_KEY && _sitzGemeinsam()) _sitzWeg(); else sessionStorage.removeItem(k); }
+};
+// Umstieg von v235: laufende Anmeldung dieses Tabs mitnehmen, damit nach dem Update niemand neu anmelden muss
+try { const _alt = sessionStorage.getItem('mm_auth'); if (_alt && !sitzSpeicher.getItem(SITZ_KEY)) sessionStorage.setItem(SITZ_KEY, _alt); sessionStorage.removeItem('mm_auth'); } catch(e) {}
+if (_sitzGemeinsam() && _sitzRest() <= 0) _sitzWeg();
 const supaClient = window.supabase.createClient(SUPA_URL, SUPA_KEY, {
   auth: {
     persistSession: true,
     autoRefreshToken: true,
     detectSessionInUrl: false,
-    storage: window.sessionStorage,
-    storageKey: 'mm_auth'
+    storage: sitzSpeicher,
+    storageKey: SITZ_KEY,
+    // Sperre ausdruecklich setzen: Dashboard und MM duerfen denselben Refresh-Token nie gleichzeitig verbrauchen.
+    // supabase-js kommt ohne feste Version vom CDN, der eingebaute Standard kann sich aendern.
+    lock: (name, _wartezeit, fn) => navigator.locks ? navigator.locks.request('lock:' + SITZ_KEY, fn) : fn()
   }
 });
 
@@ -2317,9 +2350,60 @@ let _currentEmail = null;   // FIX v135: Login-E-Mail (Sichtbarkeit Urlaubs-Uebe
 let _currentUid = null;     // v158: auth.uid() – fuer eigene OL-Termine im Kalender
 
 // Token bei jeder Auth-Aenderung (Login, Auto-Refresh, Logout) aktuell halten
+// v236: supabase-js meldet auch Aenderungen aus anderen Tabs. Nur die eigene Sitzung zaehlt, sonst schriebe ein Tab
+// unter fremdem Namen bzw. stuende ohne Token da, weil sich nebenan jemand anderes abgemeldet hat.
 supaClient.auth.onAuthStateChange((_event, session) => {
-  _token = session ? (session.access_token || null) : null;
+  if (!session) { if (!sitzSpeicher.getItem(SITZ_KEY)) _token = null; return; }
+  if (_currentUid && session.user && session.user.id && session.user.id !== _currentUid) return;
+  _token = session.access_token || null;
 });
+
+// v236: Waechter fuer die gemeinsame Sitzung (tut nichts bei einer Sitzung, die nur in diesem Tab liegt)
+const SitzWaechter = {
+  dabei: _sitzGemeinsam(), geht: false, zuletzt: 0,
+  neuLaden(){ if (this.geht) return; this.geht = true; document.documentElement.style.visibility = 'hidden'; location.reload(); },
+  pruefen(){
+    if (this.geht || !_sitzGemeinsam()) return;
+    this.dabei = true;
+    const rest = _sitzRest(), dot = document.getElementById('sync-dot');
+    if (rest <= 0) {
+      if (dot && dot.classList.contains('syncing') && rest > -60000) return;      // laufende Speicherung noch zu Ende bringen
+      const s = localStorage.getItem(SITZ_KEY); _sitzWeg();
+      try { fetch(SUPA_URL + '/auth/v1/logout?scope=local', { method:'POST', keepalive:true, headers:{ apikey:SUPA_KEY, Authorization:'Bearer ' + JSON.parse(s).access_token } }).catch(()=>{}); } catch(e) {}
+      return this.neuLaden();
+    }
+    let b = document.getElementById('sitz-warnung');
+    if (rest > SITZ_WARNUNG) { if (b) b.remove(); return; }
+    if (!b) {
+      b = document.createElement('div'); b.id = 'sitz-warnung'; b.setAttribute('role', 'alert');
+      b.style.cssText = 'position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:2147483000;background:#0f172a;color:#fff;border-radius:8px;padding:12px 16px;font-size:14px;max-width:92vw';
+      document.body.appendChild(b);
+    }
+    const ende = Date.now() - (+localStorage.getItem(SITZ_SEIT)||0) > SITZ_HOECHSTENS - SITZ_WARNUNG;
+    b.textContent = 'Du wirst in ' + Math.max(1, Math.ceil(rest/60000)) + ' Min. automatisch abgemeldet. ' + (ende ? 'Bitte jetzt speichern.' : 'Zum Weiterarbeiten einfach klicken.');
+  },
+  tat(){
+    if (Date.now() - this.zuletzt < 15000 && !document.getElementById('sitz-warnung')) return;
+    if (!_sitzGemeinsam()) return;
+    if (_sitzRest() <= 0) return this.pruefen();
+    this.zuletzt = Date.now(); localStorage.setItem(SITZ_AKTIV, this.zuletzt); this.pruefen();
+  },
+  start(){
+    ['pointerdown','keydown','wheel','touchmove'].forEach(e => window.addEventListener(e, () => this.tat(), { capture:true, passive:true }));
+    setInterval(() => this.pruefen(), 15000);
+    ['focus','pageshow'].forEach(e => window.addEventListener(e, () => this.pruefen()));
+    document.addEventListener('visibilitychange', () => this.pruefen());
+    window.addEventListener('storage', e => {
+      if (e.key !== SITZ_KEY && e.key !== null) return;
+      if (sessionStorage.getItem(SITZ_KEY)) return;                                // eigene Sitzung dieses Tabs: geht uns nichts an
+      const v = localStorage.getItem(SITZ_KEY);
+      if (!v) { if (this.dabei) this.neuLaden(); return; }                         // nebenan abgemeldet → hier auch
+      if (!this.dabei && !_currentUser) return this.neuLaden();                    // nebenan angemeldet → hier auch
+      try { _token = JSON.parse(v).access_token || _token; } catch(x) {}           // nebenan erneuert → neuen Token benutzen
+    });
+  }
+};
+SitzWaechter.start();
 
 // OL-Stammdaten (kein Geheimnis – nur Anzeige/Filter in der Urlaubs-Uebersicht)
 const OL_INFO = [
@@ -2894,6 +2978,10 @@ const ClaudeExport = {
         if (!md.zettel_ok && stunden > 0) hinweise.push('Stundenzettel fehlt');
         if (!m.datev_lohnarten || !m.datev_lohnarten.length) hinweise.push('Keine DATEV-Lohnart');
         if (abwesendTage > 0 && !vts.length) hinweise.push('Abwesend ohne Vertretung');
+        // v235: Rest-Zahl bei unbezahlten Tagen ohne Kalendertag (Fehler bis v234, Romano 09.12.2026) – nur ein Hinweis fuer Claude
+        { const _ubKal = Object.entries(m.abwesenheiten||{}).filter(([d,t]) => d.startsWith(k+'-') && t === 'unbezahlt').length;
+          const _ubZahl = parseFloat(md.unbezahlt_tage) || 0;
+          if (_ubZahl > _ubKal) hinweise.push('Unbezahlt-Rest: Zahl ' + _ubZahl + ', Kalendertage ' + _ubKal); }
         if (vts.some(v => !v.maId || !v.stunden)) hinweise.push('Vertretung unvollstaendig');
         if (vts.some(v => v.maId && parseFloat(v.stunden) > 0) && !_vtHatFehltage(m, k)) hinweise.push('Vertretung ohne Abwesenheit'); // v201
         if (vts.some(v => { const vt = v.maId && parseFloat(v.stunden) > 0 ? ma.find(x => x.id === v.maId) : null; return vt && _vtUeberschneidung(m, vt, k).alle; })) hinweise.push('Vertreter selbst abwesend'); // v225
@@ -3079,7 +3167,7 @@ const ClaudeVorschlaege = {
 // aber nie mitten in einer Eingabe: Ist ein Fenster/Formular offen, eine Speicherung
 // unterwegs oder ein Feld in Bearbeitung, erscheint nur ein Hinweis mit Knopf,
 // und neu geladen wird, sobald alles zu ist. Anmeldung und Monat bleiben erhalten
-// (liegen im sessionStorage).
+// (liegen im sessionStorage bzw. seit v236 bei verbundenem Handy im localStorage).
 const VersionsWaechter = {
   eigene: (document.title.match(/v(\d+)/) || [0, 0])[1] * 1,
   neu: 0, timer: null,
@@ -3543,7 +3631,43 @@ let _lockPingInterval = null;
 let _autoSaveTimeout = null;
 
 // ── LOGIN UI ──────────────────────────────────────────────
+// v236: Ist fuer den Zugang ein Handy verbunden und der Code noch nicht eingegeben? → Kennung des Handys, sonst null
+async function _codeNoetig(session) {
+  if (_sitzStufe(JSON.stringify(session)) === 'aal2') return null;
+  const { data, error } = await supaClient.auth.mfa.listFactors();
+  if (error) throw error;
+  return data && data.totp && data.totp.length ? data.totp[0].id : null;           // totp = nur bestaetigte
+}
+let _codeFaktor = null;
+function _codeFeldZeigen(faktorId) {
+  _codeFaktor = faktorId;
+  const an = !!faktorId;
+  document.getElementById('li-code-fg').style.display = an ? '' : 'none';
+  ['li-email','li-pw'].forEach(id => { const f = document.getElementById(id); f.disabled = an; f.closest('.login-fg').style.display = an ? 'none' : ''; });
+  document.querySelector('.login-sub').textContent = an ? 'Zweite Bestätigung: Code-App auf dem Handy öffnen' : 'Bitte melde dich an um fortzufahren';
+  document.getElementById('li-code').value = '';
+  if (an) document.getElementById('li-code').focus();
+}
+async function _codeAbbrechen() {
+  try { await supaClient.auth.signOut({ scope:'local' }); } catch(e) {}
+  try { sessionStorage.removeItem(SITZ_KEY); } catch(e) {}
+  location.reload();
+}
+async function _codePruefen() {
+  const btn = document.querySelector('.login-btn'), code = document.getElementById('li-code').value.trim();
+  document.getElementById('li-err').style.display = 'none';
+  if (!/^\d{6}$/.test(code)) { showLoginErr('Bitte die sechs Ziffern aus der App eingeben.'); return; }
+  btn.textContent = 'Wird geprüft…'; btn.disabled = true;
+  try {
+    const { error } = await supaClient.auth.mfa.challengeAndVerify({ factorId:_codeFaktor, code });
+    if (error) { showLoginErr(error.status === 422 || /totp|mfa_verification/i.test((error.code||'') + error.message) ? 'Der Code stimmt nicht. Bitte den aktuellen Code nehmen.' : 'Anmeldung nicht möglich: ' + error.message); document.getElementById('li-code').value = ''; }
+    else { location.reload(); return; }                                            // Neustart mit der gemeinsamen Sitzung
+  } catch(e) { showLoginErr('Fehler beim Anmelden: ' + (e.message || e)); }
+  btn.textContent = 'Anmelden →'; btn.disabled = false;
+}
+
 async function doLoginUI() {
+  if (_codeFaktor) return _codePruefen();                                          // v236
   const email = document.getElementById('li-email').value.trim();
   const pw    = document.getElementById('li-pw').value;
   const errEl = document.getElementById('li-err');
@@ -3559,6 +3683,9 @@ async function doLoginUI() {
       btn.textContent = 'Anmelden →'; btn.disabled = false;
       return;
     }
+    // v236: Handy verbunden → erst der Code, vorher wird nichts geladen
+    const _faktor = await _codeNoetig(data.session);
+    if (_faktor) { document.getElementById('li-pw').value = ''; _codeFeldZeigen(_faktor); btn.textContent = 'Anmelden →'; btn.disabled = false; return; }
     _token = data.session.access_token;
     _currentEmail = ((data.user && data.user.email) || '').toLowerCase(); // FIX v135
     // 2) Rolle + Anzeigename aus user_profiles laden
@@ -3602,8 +3729,11 @@ function showLoginErr(msg) {
 }
 
 async function doLogout() {
-  if (!confirm('Wirklich abmelden?')) return;
-  try { await supaClient.auth.signOut(); } catch(e) {}
+  // v236: gemeinsame Sitzung → Dashboard und Winterdienst in diesem Browser gehen mit, andere Geraete bleiben angemeldet
+  const _gem = _sitzGemeinsam();
+  if (!confirm(_gem ? 'Wirklich abmelden? Gilt auch für Dashboard und Winterdienst in diesem Browser.' : 'Wirklich abmelden?')) return;
+  try { await supaClient.auth.signOut(_gem ? { scope:'local' } : undefined); } catch(e) {}
+  if (_gem) _sitzWeg();
   _token = null; _currentUser = null; _currentRolle = null; _currentKuerzel = null; _currentEmail = null; _currentUid = null;
   // Priorität 3: alle Sitzungsdaten leeren (Auth-Session liegt in sessionStorage).
   // Hinweis: das Änderungsprotokoll ('mm_aenderungslog') bleibt absichtlich erhalten
@@ -3807,11 +3937,21 @@ document.addEventListener('DOMContentLoaded', async function autoLogin() {
     document.getElementById('login-overlay').classList.remove('hidden');
     return;
   }
+  // v236: Passwort war richtig, Code fehlt noch (z. B. Seite neu geladen) → nicht hineinlassen, Code abfragen
+  try {
+    const _faktor = await _codeNoetig(session);
+    if (_faktor) { _token = null; document.getElementById('login-overlay').classList.remove('hidden'); _codeFeldZeigen(_faktor); return; }
+  } catch(e) {
+    _token = null; document.getElementById('login-overlay').classList.remove('hidden');
+    showLoginErr('Anmeldung konnte nicht geprüft werden. Bitte Internet prüfen und die Seite neu laden.'); return;
+  }
   _token = session.access_token;
   _currentEmail = ((session.user && session.user.email) || '').toLowerCase(); // FIX v135
   const ok = await loadProfile(session.user.id);
   if (!ok) {
-    try { await supaClient.auth.signOut(); } catch(e) {}
+    // v236: gemeinsame Sitzung nicht wegwerfen (kurzer Netzausfall wuerde sonst auch das Dashboard abmelden)
+    if (_sitzGemeinsam()) showLoginErr('Profil konnte nicht geladen werden. Bitte die Seite neu laden.');
+    else try { await supaClient.auth.signOut(); } catch(e) {}
     document.getElementById('login-overlay').classList.remove('hidden');
     return;
   }
@@ -4423,6 +4563,13 @@ function maOSollMA(m, o, monatKey, maAbrModell) {
 // so faelschlich mehrere Stunden vom GESAMTEN Monats-Soll (alle Objekte!) abgezogen.
 // Der exakte Abzug (nur die tatsaechlichen Stunden des betroffenen Wochentags bei
 // GENAU diesem Objekt) erfolgt jetzt separat in _objUnbezahltStundenAbzug().
+// v235: KALENDER IST DIE WAHRHEIT fuer unbezahlte Tage (Romano 09.12.2026). ALTER FEHLER: Das Feld "Unbezahlte Tage"
+// im Monatsdialog ist nur lesbar, sein Wert kommt aus den im Kalender markierten Tagen. Beim Speichern ging aber die
+// Markierung "automatisch aus dem Kalender" (_ub_auto) verloren. Wurde der Tag danach im Kalender wieder entfernt,
+// blieb die Zahl im Datensatz stehen, das Feld lud sie erneut und schrieb sie beim Speichern zurueck - nicht mehr
+// loswerdbar, das Soll sank dauerhaft um einen Tag (Erstein, Dez. 2026). Ab diesem Monat zaehlen nur noch die
+// datierten Kalendertage; Feld, Speichern und Soll-Berechnung ignorieren Reste. Fruehere Monate bleiben wie sie waren.
+var KALENDER_WAHRHEIT_AB = '2026-12';
 function _fehlzeitAbzugFaktor(m, monatKey) {
   const mk = monatKey || getAM();
   const md = (m.monats_daten || {})[mk] || {};
@@ -4439,7 +4586,7 @@ function _fehlzeitAbzugFaktor(m, monatKey) {
   // (manuell ins Feld getippt) bleiben beim Arbeitstage-Anteil.
   const unbezTage  = parseFloat(md.unbezahlt_tage) || 0;
   const datierte   = _maUnbezKalenderTage(m, mk).length;
-  const pauschale  = Math.max(0, unbezTage - datierte);
+  const pauschale  = (mk >= KALENDER_WAHRHEIT_AB) ? 0 : Math.max(0, unbezTage - datierte);   // v235: ab Dezember 2026 nur Kalendertage
   if (pauschale > 0) unbezahltTage += pauschale;
 
   // 2) KK-Zahlung ab Datum: Arbeitstage ab diesem Datum bis Monatsende
@@ -8566,7 +8713,9 @@ const vtRows = (_vtData||[]).filter(v=>v.maId&&parseFloat(v.stunden)>0);
 // Sonderstunden direkt aus _ssData (Typeahead speichert live)
 const ssRows = (_ssData||[]).filter(e=>e.maId&&parseFloat(e.stunden)>0);
 // Immer schreiben (auch wenn leer) – sonst bleiben gelöschte Daten stehen
-const unbezahlt = parseFloat(document.getElementById('md-unbezahlt')?.value) || 0;
+// v235: ab Dezember 2026 zaehlt der Kalender (das Feld ist nur lesbar und konnte alte Reste zurueckschreiben)
+const _kalUb = Object.entries(m.abwesenheiten || {}).filter(([d, t]) => d.startsWith(k + '-') && t === 'unbezahlt').length;
+const unbezahlt = (k >= KALENDER_WAHRHEIT_AB) ? _kalUb : (parseFloat(document.getElementById('md-unbezahlt')?.value) || 0);
 const kkAbDatum = document.getElementById('md-kk-ab')?.value || '';
 // FIX v104: Bestehende Zusatzfelder (vertretungs_gutschrift, grund_mehrarbeit) erhalten
 const prevMd = m.monats_daten[k] || {};
@@ -8593,7 +8742,7 @@ Object.entries(m.abwesenheiten||{}).forEach(([d,t])=>{if(d.startsWith(_abPrefix)
 document.getElementById('md-url').value=_abU||'';
 document.getElementById('md-krank').value=_abK||'';
 document.getElementById('md-notiz').value=md.notiz||'';
-const _unbEl=document.getElementById('md-unbezahlt');if(_unbEl)_unbEl.value=_abUb>0?_abUb:(md.unbezahlt_tage||'');
+const _unbEl=document.getElementById('md-unbezahlt');if(_unbEl)_unbEl.value=_abUb>0?_abUb:((k>=KALENDER_WAHRHEIT_AB)?'':(md.unbezahlt_tage||''));   // v235: keine Reste anzeigen
 const _kkEl=document.getElementById('md-kk-ab');if(_kkEl)_kkEl.value=md.kk_ab_datum||'';
 _renderFehlzeitHinweis(m, k);
 const gp=(md.grund_mehrarbeit||'').split(': ');
@@ -8883,7 +9032,7 @@ m.monats_daten[mk].krank=k;
 // FIX v138: Unbezahlt-Tage aus Kalender -> Lohnkürzung (nur automatisch verwalten,
 // manuelle Werte ohne Kalendereinträge nicht ungefragt überschreiben)
 if(ubz>0){ m.monats_daten[mk].unbezahlt_tage=ubz; m.monats_daten[mk]._ub_auto=true; }
-else if(m.monats_daten[mk]._ub_auto){ m.monats_daten[mk].unbezahlt_tage=0; m.monats_daten[mk]._ub_auto=false; }
+else if(m.monats_daten[mk]._ub_auto || mk>=KALENDER_WAHRHEIT_AB){ m.monats_daten[mk].unbezahlt_tage=0; m.monats_daten[mk]._ub_auto=false; }   // v235: ab Dezember immer
 const curMonthIdx=ami;
 const curYear=parseInt(getAM().split('-')[0]);
 if(mo===curMonthIdx && y===curYear){
@@ -8892,7 +9041,7 @@ const krEl=document.getElementById('md-krank');
 if(urlEl)urlEl.value=u>0?u:'';
 if(krEl)krEl.value=k>0?k:'';
 const ubEl=document.getElementById('md-unbezahlt');
-if(ubEl)ubEl.value=ubz>0?ubz:(m.monats_daten[mk].unbezahlt_tage||'');
+if(ubEl)ubEl.value=ubz>0?ubz:((mk>=KALENDER_WAHRHEIT_AB)?'':(m.monats_daten[mk].unbezahlt_tage||''));   // v235
 }
 // FIX v138: Vertretungsblock immer mit dem Kalendermonat rendern
 _kalSyncVtBlocks();
