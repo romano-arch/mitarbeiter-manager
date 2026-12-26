@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="MM 2026">
 <meta name="theme-color" content="#ffffff">
 <link rel="manifest" id="pwa-manifest">
-<title>MitarbeiterManager v236</title>
+<title>MitarbeiterManager v239</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -1486,6 +1486,39 @@ svg.ico-fill{fill:currentColor;stroke-width:0;width:.75em;height:.75em;vertical-
 .dv-gruen{background:var(--gbg);border-color:var(--gbd);color:var(--green)}
 .dv-gruen .dv-titel{margin-bottom:0}
 .dv-gelb{background:var(--obg);border-color:var(--obd);color:var(--orange)}
+/* v237: Qualitätskontrolle (Testversion) */
+#tab-qk #qk-c{max-width:900px;margin:0 auto;font-size:14px}
+#tab-qk h1{font-size:20px;margin:0;font-weight:600}#tab-qk h2{font-size:15px;margin:20px 0 8px;font-weight:600}
+#tab-qk .qk-sub{color:var(--muted);font-size:12.5px;font-weight:400}
+#tab-qk .qk-test{background:#fefce8;color:#a16207;border:1px solid #fde68a;border-radius:8px;padding:8px 12px;font-size:12.5px;margin-bottom:14px}
+#tab-qk .qk-karte{background:#fff;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden}
+#tab-qk .qk-reihe{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px;align-items:center}
+#tab-qk button{font-family:inherit;color:inherit;cursor:pointer}
+#tab-qk .qk-chip{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:7px 12px;min-height:40px;font-size:13.5px}
+#tab-qk .qk-chip.an,#tab-qk .qk-p{background:#0f172a;color:#fff;border-color:#0f172a}
+#tab-qk .qk-btn{border-radius:8px;padding:9px 15px;min-height:42px;border:1px solid #e2e8f0;background:#fff;font-size:14px}
+#tab-qk .qk-btn.qk-p{background:#0f172a;border-color:#0f172a;color:#fff}
+#tab-qk input[type=date]{width:auto;min-height:40px}#tab-qk #qk-suche{font-size:15px;padding:10px 12px}
+#tab-qk .qk-raum{display:flex;width:100%;gap:12px;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid #e2e8f0;padding:11px 14px;font-size:14px}
+#tab-qk .qk-raum:last-child,#tab-qk .qk-punkt:last-child,#tab-qk .qk-erg:last-child{border-bottom:0}#tab-qk .qk-raum:hover{background:#f8fafc}
+#tab-qk .qk-nr{min-width:46px;font-weight:600}#tab-qk .qk-wo{flex:1;min-width:0}
+#tab-qk .qk-badge{font-size:12px;border:1px solid #e2e8f0;border-radius:6px;padding:2px 8px;white-space:nowrap;color:#64748b;background:#f8fafc}
+#tab-qk .qk-g{color:#047857;background:#ecfdf5;border-color:#a7f3d0}#tab-qk .qk-h{color:#4d7c0f;background:#f7fee7;border-color:#d9f99d}#tab-qk .qk-o{color:#c2410c;background:#fff7ed;border-color:#fed7aa}#tab-qk .qk-r{color:#b91c1c;background:#fef2f2;border-color:#fecaca}#tab-qk .qk-y{color:#a16207;background:#fefce8;border-color:#fde68a}
+#tab-qk .qk-punkt{padding:13px 14px;border-bottom:1px solid #e2e8f0}
+#tab-qk .qk-wahl{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:9px}
+#tab-qk .qk-wahl button{background:#fff;border:1px solid #e2e8f0;border-radius:8px;min-height:44px;font-size:14px}
+#tab-qk .qk-wahl button.ok{background:#047857;color:#fff;border-color:#047857}#tab-qk .qk-wahl button.m{background:#b91c1c;color:#fff;border-color:#b91c1c}
+#tab-qk .qk-mehr{margin-top:9px;display:grid;gap:8px}#tab-qk .qk-mehr textarea{min-height:58px;font-size:15px}
+#tab-qk .qk-bild{max-width:160px;border-radius:8px;display:block;margin-top:6px}
+#tab-qk .qk-foto{border:1px solid #e2e8f0;border-radius:8px;padding:9px 12px;cursor:pointer;justify-self:start;background:#fff;font-size:14px;text-transform:none;letter-spacing:0;font-weight:400;color:#0f172a}
+#tab-qk .qk-grau{background:#f8fafc;color:#64748b}#tab-qk .qk-kopf{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:0;font-size:14px}
+#tab-qk .qk-merke{padding:12px 14px;margin:0 0 12px;background:#fff7ed;border-color:#fed7aa;color:#9a3412}
+#tab-qk .qk-zahlen{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}#tab-qk .qk-zahlen>div{padding:12px}#tab-qk .qk-zahlen b{display:block;font-size:22px}
+#tab-qk .qk-erg{padding:12px 14px;border-bottom:1px solid #e2e8f0}#tab-qk .qk-z{display:flex;gap:10px;align-items:center}
+#tab-qk .qk-balken{height:8px;background:#e2e8f0;border-radius:4px;margin-top:8px;position:relative}#tab-qk .qk-balken i{display:block;height:100%;border-radius:4px}#tab-qk .qk-balken u{position:absolute;left:85%;top:-3px;height:14px;width:2px;background:#0f172a}
+#tab-qk .qk-leer{padding:22px;text-align:center;color:#64748b}
+@media(max-width:520px){#tab-qk .qk-zahlen{grid-template-columns:1fr 1fr}}
+#tab-qk summary{cursor:pointer;padding:11px 14px;color:#64748b}#tab-qk .qk-rest{padding:0 14px 12px;color:#64748b;max-height:320px;overflow:auto;line-height:1.9}#tab-qk #qk-ksuche{font-size:15px;padding:10px 12px}
 </style>
 <!-- Supabase Auth Client (echte Anmeldung) -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -1608,7 +1641,7 @@ svg.ico-fill{fill:currentColor;stroke-width:0;width:.75em;height:.75em;vertical-
   </div>
 </div>
 <!-- ── LOCK BANNER ── -->
-<header role="banner"><div class="logo"><div class="logo-mark"><i data-lucide="users"></i></div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v236</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
+<header role="banner"><div class="logo"><div class="logo-mark"><i data-lucide="users"></i></div><div><div class="logo-text">MitarbeiterManager <span style="font-size:10px;opacity:.55;font-weight:400">v239</span></div><div class="logo-sub" id="sync-label">Wird geladen...</div></div></div><div class="hstats"><button class="hstat" onclick="fSt('')" id="hs-alle" aria-label="Alle Mitarbeiter anzeigen" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-total">—</div><div class="hl">Gesamt</div></div></button><button class="hstat" onclick="fSt('Aktiv')" id="hs-aktiv" aria-label="Aktive Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--green)"></span><div><div class="hv" id="st-aktiv" style="color:var(--green)">—</div><div class="hl">Aktiv</div></div></button><button class="hstat" onclick="fSt('Krank')" id="hs-krank" aria-label="Kranke Mitarbeiter filtern" type="button"><span class="dot" style="background:#d97706"></span><div><div class="hv" id="st-krank" style="color:#d97706">—</div><div class="hl">Krank</div></div></button><button class="hstat" onclick="fSt('Urlaub')" id="hs-urlaub" aria-label="Mitarbeiter im Urlaub filtern" type="button"><span class="dot" style="background:var(--blue)"></span><div><div class="hv" id="st-urlaub" style="color:var(--blue)">—</div><div class="hl">Urlaub</div></div></button><button class="hstat" onclick="fSt('Ausgeschieden')" id="hs-ausgeschieden" aria-label="Ausgeschiedene Mitarbeiter filtern" type="button"><span class="dot" style="background:var(--muted2)"></span><div><div class="hv" id="st-ausgeschieden" style="color:var(--muted)">—</div><div class="hl">Ausgeschieden</div></div></button><button class="hstat" onclick="fOL('M')" id="hs-m" aria-label="Filter: Fr. Grippo" type="button"><span class="olb ol-M">M</span><div><div class="hv" id="st-m" style="color:var(--ol-m)">—</div><div class="hl">Fr. Grippo</div></div></button><button class="hstat" onclick="fOL('I')" id="hs-i" aria-label="Filter: Hr. Incecik" type="button"><span class="olb ol-I">I</span><div><div class="hv" id="st-i" style="color:var(--ol-i)">—</div><div class="hl">Hr. Incecik</div></div></button></div>
 <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
   <div id="sync-bar"><div class="sync-dot" id="sync-dot"></div><span id="sync-text">–</span></div>
   <div class="user-badge" onclick="doLogout()" title="Abmelden"><div class="user-dot"></div><span id="user-name-badge">–</span><span class="ub-out" style="font-size:11px"><i data-lucide="log-out" style="width:13px;height:13px"></i>abmelden</span></div>
@@ -1624,7 +1657,7 @@ svg.ico-fill{fill:currentColor;stroke-width:0;width:.75em;height:.75em;vertical-
 <button class="tab" data-tab="urlaub" onclick="showTab('urlaub')" type="button"><span class="tab-icon"><i data-lucide="tree-palm"></i></span><span class="tab-lbl">Urlaub</span></button>
 
 <button class="tab" data-tab="objekte" onclick="showTab('objekte')" type="button"><span class="tab-icon"><i data-lucide="building-2"></i></span><span class="tab-lbl">Kunden</span></button><button class="tab" data-tab="termine" onclick="showTab('termine')" type="button"><span class="tab-icon"><i data-lucide="calendar-days"></i></span><span class="tab-lbl">Termine</span></button>
-<button class="tab admin-tab" data-tab="admin" id="tab-admin-btn" onclick="showTab('admin')" type="button" style="display:none"><span class="tab-icon"><i data-lucide="settings"></i></span><span class="tab-lbl">Admin</span></button><div style="flex:1"></div>
+<button class="tab" data-tab="qk" id="tab-qk-btn" onclick="showTab('qk')" type="button" style="display:none"><span class="tab-icon"><i data-lucide="clipboard-check"></i></span><span class="tab-lbl">Qualität</span></button><button class="tab admin-tab" data-tab="admin" id="tab-admin-btn" onclick="showTab('admin')" type="button" style="display:none"><span class="tab-icon"><i data-lucide="settings"></i></span><span class="tab-lbl">Admin</span></button><div style="flex:1"></div>
 </nav><main role="main"><div class="sec active" id="tab-liste"><div class="toolbar"><div class="sw"><svg class="si" width="14" height="14" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input class="sb" placeholder="Name, Nr., Kunde..." id="search" oninput="renderDebounced()" aria-label="Mitarbeiter suchen" autocomplete="off"></div><div class="filter-wrap"><button class="filter-btn" id="fp-btn" onclick="toggleFP()" type="button"><i data-lucide="list-filter"></i> Filter <span class="filter-badge" id="fp-badge">0</span></button><div class="filter-panel" id="fp-panel"><span class="fp-label">Status</span><select class="fsel" id="f-status" onchange="render();updateFP()" style="width:100%"><option value="">Alle Status</option><option>Aktiv</option><option>Krank</option><option>Urlaub</option><option>Ausgeschieden</option></select><span class="fp-label">Objektleiter</span><select class="fsel" id="f-ol" onchange="render();updateFP()" style="width:100%"><option value="">Alle OL</option><option value="M">M – Fr. Grippo</option><option value="I">I – Hr. Incecik</option></select><span class="fp-label">Kunde</span><select class="fsel" id="f-kunde" onchange="render();updateFP()" style="width:100%"><option value="">Alle Kunden</option></select><button class="fp-reset" onclick="resetFP()">↺ Zurücksetzen</button></div></div><div style="display:flex;align-items:center;gap:4px;border:1px solid var(--border);border-radius:var(--r);background:var(--white);padding:3px 6px;box-shadow:var(--sh)">
   <button onclick="amNav(-1)" style="background:none;border:none;cursor:pointer;font-size:15px;color:var(--muted);padding:0 3px;line-height:1" title="Vorheriger Monat"><i data-lucide="chevron-left"></i></button>
   <span id="am-label" style="font-size:12px;font-weight:600;color:var(--acc);min-width:90px;text-align:center">–</span>
@@ -1635,6 +1668,7 @@ svg.ico-fill{fill:currentColor;stroke-width:0;width:.75em;height:.75em;vertical-
 <div class="sec" id="tab-neueinst"><div class="toolbar"><button class="btn btn-p" onclick="openNeu()"><i data-lucide="user-plus"></i> Neue Anfrage ausfüllen</button><div style="font-size:13px;color:var(--muted)">Vor Ort beim Kunden ausgefüllte Einstellungsbögen – landen hier sofort im Büro.</div><label style="display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);margin-left:auto" id="neu-filter-wrap"><input type="checkbox" id="neu-f-alle" onchange="renderNeuListe()"> auch erledigte anzeigen</label></div><div id="neu-list" style="padding:4px 2px 30px"></div></div>
 <div class="sec" id="tab-objekte"><div class="toolbar"><div class="sw"><svg class="si" width="14" height="14" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input class="sb" placeholder="Kunde / Objekt suchen..." id="osearch" oninput="renderObj()"></div><select class="fsel" id="of-st" onchange="renderObj()"><option value="aktiv">Aktive Kunden</option><option value="ehemalig">Ehemalige Kunden</option><option value="">Alle</option></select><select class="fsel" id="of-kap" onchange="renderObj()"><option value="">Alle Kapazitäten</option><option value="miss">⚠ Kapazität fehlt</option><option value="over">🔴 Überschritten</option><option value="ok">✅ OK</option></select><button class="btn btn-p" id="btn-neuer-kunde" onclick="openOM()"><i data-lucide="plus"></i> Neuer Kunde</button><div style="font-size:12px;color:var(--muted);margin-left:auto" id="oinfo"></div></div><div id="ogrid"></div></div>
 
+<div class="sec" id="tab-qk"><div id="qk-c"></div></div>
 <div class="sec" id="tab-termine"><div id="termine-c"></div></div>
 <div class="sec" id="tab-urlaub"><div id="urlaub-c"></div></div>
 <div class="sec" id="tab-dashboard">
@@ -2859,18 +2893,67 @@ function v224EigenesFenster(art){
   showAlert('In eigenem Fenster geöffnet ✓ – dort bearbeiten und hier schließen, damit nichts doppelt geändert wird.');
 }
 function _v224UrlOeffnen(){
-  let q; try{ q=new URLSearchParams(location.search); }catch(e){ return; }
-  const maId=q.get('ma'), kdId=q.get('kd');
+  let q=null; try{ q=new URLSearchParams(location.search); }catch(e){}
+  const maId=q&&q.get('ma'), kdId=q&&q.get('kd');
   try{ history.replaceState(null,'',location.pathname); }catch(e){}
-  if(maId && ma.some(x=>String(x.id)===String(maId))){
-    const m=ma.find(x=>String(x.id)===String(maId));
-    document.title='MM – '+(m.nachname||'')+(m.vorname?', '+m.vorname:'');
-    setTimeout(()=>openMAM(m.id), 300);
-  } else if(kdId && obj.some(x=>String(x.id)===String(kdId))){
-    const o=obj.find(x=>String(x.id)===String(kdId));
-    document.title='MM – '+(o.name||'Kunde');
-    setTimeout(()=>openOM(o.id), 300);
+  if(!_mmWunsch && (maId||kdId)) _mmWunsch = maId ? {art:'ma',id:maId} : {art:'kd',id:kdId};
+  _mmBereit=true;
+  setTimeout(_mmWunschErfuellen, 300);
+}
+// ── v239: DASHBOARD OEFFNET MITARBEITER/KUNDEN IM SCHON OFFENEN MM (Romano 26.12.2026) ──
+// Das Dashboard schickt dem Fenster, das es selbst geoeffnet hat, eine Nachricht {acs:'mm-oeffnen', art:'ma'|'kd'|'', id, nr}.
+// Hier geht dann nur der Mitarbeiter/Kunde auf, ohne Neuladen. Die Antwort {acs:'mm-ok', nr} kommt sofort; bleibt sie aus
+// (aeltere Version, Seite weg), oeffnet das Dashboard ein neues Fenster. Es wird nur geoeffnet, nie gespeichert.
+// Angenommen wird nur vom oeffnenden Fenster (opener) derselben Adresse oder vom lokalen Dashboard (file:// = Herkunft 'null').
+let _mmBereit=false, _mmWunsch=null, _mmLaeuft=false, _mmGemeldet=false, _mmBearbeitet=false;
+const _mmTitel=document.title;
+const _mmOffen=id=>document.getElementById(id).classList.contains('open');
+window.addEventListener('message', e=>{
+  const d=e.data;
+  if(!d || d.acs!=='mm-oeffnen' || !window.opener || e.source!==window.opener) return;
+  if(e.origin!==location.origin && e.origin!=='null') return;
+  try{ e.source.postMessage({acs:'mm-ok', nr:d.nr}, e.origin==='null'?'*':e.origin); }catch(x){ return; }
+  if((d.art!=='ma' && d.art!=='kd') || !d.id) return;   // nur nach vorn holen
+  _mmWunsch={art:d.art, id:String(d.id)}; _mmGemeldet=false;
+  setTimeout(_mmWunschErfuellen, 0);
+});
+// Wurde im offenen Mitarbeiter-/Kundenfenster etwas eingegeben? Reiter, Blaettern und Schliessen zaehlen nicht.
+['input','change','click'].forEach(art=>document.addEventListener(art, e=>{
+  if(!e.isTrusted || !e.target.closest || !e.target.closest('#mambg,#ombg')) return;
+  if(art==='click'){
+    const k=e.target.closest('[onclick],button');
+    if(!k || /^\s*(mamSeite|kalNav|swMon|maoToggle|closeMAM|closeOM|v224|openMAMfromOM|openOMfromMAM)/.test(k.getAttribute('onclick')||'')) return;
+    if(k.id==='mambg' || k.id==='ombg') return;
   }
+  _mmBearbeitet=true;
+}, true));
+new MutationObserver(()=>{ if(!_mmOffen('mambg') && !_mmOffen('ombg')){ _mmBearbeitet=false; document.title=_mmTitel; } })
+  .observe(document.getElementById('mambg'), {attributes:true, attributeFilter:['class']});
+new MutationObserver(()=>{ if(!_mmOffen('mambg') && !_mmOffen('ombg')){ _mmBearbeitet=false; document.title=_mmTitel; } })
+  .observe(document.getElementById('ombg'), {attributes:true, attributeFilter:['class']});
+async function _mmWunschErfuellen(){
+  if(!_mmBereit || !_mmWunsch || _mmLaeuft) return;   // noch nicht angemeldet/geladen: kommt am Ende von initApp
+  const w=_mmWunsch, x=(w.art==='ma'?ma:obj).find(y=>String(y.id)===w.id);
+  if(!x){ _mmWunsch=null; showAlert((w.art==='ma'?'Mitarbeiter':'Kunde')+' im MM nicht gefunden.','#c05621'); return; }
+  const name=w.art==='ma' ? (x.nachname||'')+(x.vorname?', '+x.vorname:'') : (x.name||'Kunde');
+  // anderes Fenster offen (z. B. Neueinstellung): nichts wegnehmen, warten, bis es zu ist
+  if([...document.querySelectorAll('[id$="bg"].open, #cv-modal')].some(f=>f.id!=='mambg' && f.id!=='ombg')){
+    if(!_mmGemeldet){ _mmGemeldet=true; showAlert(name+' öffnet sich, sobald das offene Fenster geschlossen ist.','#c05621'); }
+    setTimeout(_mmWunschErfuellen, 1000); return;
+  }
+  _mmWunsch=null; _mmLaeuft=true;
+  try{
+    const maAuf=_mmOffen('mambg'), kdAuf=_mmOffen('ombg');
+    const schonDa = w.art==='ma' ? maAuf && !kdAuf && String(eMAid)===w.id : kdAuf && !maAuf && String(eOid)===w.id;
+    if(!schonDa){
+      if((maAuf||kdAuf) && _mmBearbeitet && !confirm('Im offenen Fenster wurde etwas geändert und noch nicht gespeichert.\n\nTrotzdem zu „'+name+'“ wechseln? Die Änderungen gehen dann verloren.')) return;
+      if(kdAuf) closeOMandReturn();
+      if(maAuf) closeMAMandReturn();
+      if(w.art==='ma') await openMAM(x.id); else openOM(x.id);
+      _mmBearbeitet=false;
+    }
+    document.title='MM – '+name;
+  } finally { _mmLaeuft=false; if(_mmWunsch) setTimeout(_mmWunschErfuellen, 0); }
 }
 window.v224EigenesFenster=v224EigenesFenster;
 
@@ -9318,6 +9401,7 @@ function applyRoles(){
   // (gesteuert ueber seeProtokoll, damit Adler/Richter den Zugriff behalten;
   //  eine evtl. spaetere Nutzerverwaltung waere superadmin-only via CAN.seeAdminTab())
   setDisp('tab-admin-btn', CAN.seeProtokoll());
+  if(typeof Qk!=='undefined') Qk.rechte(); // v237: Reiter Qualität nur Admin und nur mit Datendatei
   // OL-Filter: OL sieht nur eigenes Kuerzel und kann es nicht aendern
   const sel=document.getElementById('f-ol');
   if(isOL()){
@@ -11595,6 +11679,7 @@ if(t==='urlaub')renderUrlaub();
 if(t==='dashboard')renderDash();
 if(t==='termine')renderTermine();
 if(t==='neueinst')renderNeuListe();
+if(t==='qk')Qk.zeigen(); // v237
 }
 
 // ── PDF-Nachweis Krankheitsvertretung ─────────────────────────────────────
@@ -17440,4 +17525,198 @@ const NEU_LOGO='data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDA
   </div>
 </div>
 
+<script>
+// ── v237: QUALITAETSKONTROLLE, TESTVERSION (Romano 22.12.2026) ──
+// Raumliste und Leistungen liegen NICHT hier (die Seite ist oeffentlich), sondern in qualitaetskontrolle-daten.js neben der Datei.
+// Der Reiter erscheint nur fuer Admins und nur, wenn diese Datei da ist. Auf der Live-Seite wird sie gar nicht gesucht.
+// v238: zuerst Kunde waehlen (Romano: bei 30 Kunden). Waehlbar nur, wer LV, Raeume und Reviere hinterlegt hat; der Rest steht eingeklappt darunter.
+// Gespeichert wird nur in diesem Browser (IndexedDB mm-qk), nichts in Supabase.
+const Qk = (()=>{
+  const e=s=>_esc(s), LIVE=/github\.io$/i.test(location.hostname||'');
+  const LANG=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+  const zwei=x=>String(x).padStart(2,'0'), iso=d=>`${d.getFullYear()}-${zwei(d.getMonth()+1)}-${zwei(d.getDate())}`;
+  const vonIso=s=>new Date(s+'T12:00:00'), plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+  const kurzD=d=>`${LANG[d.getDay()]}, ${zwei(d.getDate())}.${zwei(d.getMonth()+1)}.`, langD=d=>kurzD(d)+d.getFullYear();
+  let K=[], D=null, db=null, alle=[], rg=null, geladen=false, tTimer=0;
+  const S={seite:'raeume',wer:'Reinigungskraft',ge:null,datum:iso(new Date()),raum:null,suche:'',ksuche:''};
+  const el=()=>document.getElementById('qk-c');
+
+  // ── Speicher ──
+  const oeffnen=()=>new Promise((ok,nein)=>{const r=indexedDB.open('mm-qk',1);r.onupgradeneeded=()=>r.result.createObjectStore('rundgang',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>nein(r.error)});
+  const tat=(art,f)=>new Promise((ok,nein)=>{const t=db.transaction('rundgang',art),q=f(t.objectStore('rundgang'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>nein(t.error)});
+  async function sichern(){
+    clearTimeout(tTimer);const r=rg;
+    try{
+      if(Object.keys(r.w).length){r.geaendert=new Date().toISOString();r.von=_currentUser||'';if(!alle.includes(r))alle.push(r);await tat('readwrite',s=>s.put(r))}
+      else{alle=alle.filter(x=>x!==r);await tat('readwrite',s=>s.delete(r.id))}
+    }catch(x){console.error('Qk',x);showAlert('Qualitätskontrolle: nicht gespeichert ('+(x&&x.message||x)+')','#b91c1c')}
+  }
+  // Kontrollierbar: Raeume mit LV-Leistungen und zugeteiltem Revier
+  const kontrollierbar=k=>!!(k.raeume||[]).some(r=>r.w&&k.punkte?.[r.l]?.p?.length);
+  function kunde(k){if(tTimer){tTimer=0;sichern()}D=k;S.raum=null;S.ge=null;S.suche='';S.seite='raeume';S.wer=k.raeume.some(r=>r.w==='Reinigungskraft')?'Reinigungskraft':k.raeume.find(r=>r.w).w;waehle(iso(new Date()))}
+  function waehle(datum){if(tTimer){tTimer=0;sichern()}S.datum=datum;const id=D.schluessel+'|'+datum;rg=alle.find(x=>x.id===id)||{id,objekt:D.schluessel,datum,w:{}}}
+
+  // ── Faelligkeit (Tage je Leistung sind Beispiele aus der Datendatei, bis die Revierplaene stehen) ──
+  const FT={};
+  function feiertage(j){ // Bayern
+    if(FT[j])return FT[j];const a=j%19,b=j/100|0,c=j%100,d=(19*a+b-(b/4|0)-((b-((b+8)/25|0)+1)/3|0)+15)%30,f=(32+2*(b%4)+2*(c/4|0)-d-c%4)%7,m=(a+11*d+22*f)/451|0,n=d+f-7*m+114,o=new Date(j,(n/31|0)-1,n%31+1,12);
+    return FT[j]=new Set([...[-2,1,39,50,60].map(x=>iso(plus(o,x))),...['01-01','01-06','05-01','08-15','10-03','11-01','12-25','12-26'].map(x=>j+'-'+x)]);
+  }
+  const frei=d=>d.getDay()===0||d.getDay()===6||feiertage(d.getFullYear()).has(iso(d));
+  function geplant(p,d){if(!p.tage.includes(d.getDay()))return false;const t=d.getDate();return p.n===24?t<=7||(t>14&&t<=21):p.n===12?t<=7:true}
+  // Faellt der Tag auf einen Feiertag, rueckt die Arbeit auf den naechsten Arbeitstag
+  function dran(p,d){if(frei(d))return false;if(geplant(p,d))return true;for(let x=plus(d,-1);frei(x);x=plus(x,-1))if(geplant(p,x))return true;return false}
+  const vortag=d=>{let x=plus(d,-1);while(frei(x))x=plus(x,-1);return x};
+  // Bewertet wird am Reinigungstag und am Arbeitstag danach
+  const pruefbar=(p,d)=>dran(p,d)?d:dran(p,vortag(d))?vortag(d):null;
+  const naechst=(p,d)=>{let x=plus(d,1);for(let i=0;i<70&&!dran(p,x);i++)x=plus(x,1);return x};
+  const heute=()=>vonIso(S.datum), punkte=r=>D.punkte[r.l]?.p||[], faellig=r=>punkte(r).filter(p=>pruefbar(p,heute()));
+  const key=(r,p)=>r.i+'|'+p.z, wert=(r,p,g=rg)=>g.w[key(r,p)];
+
+  // ── Auswertung ──
+  const note=q=>q>=95?1:q>=90?2:q>=85?3:q>=80?4:q>=70?5:6;
+  const farbe=q=>q>=95?'#047857':q>=90?'#84cc16':q>=85?'#f97316':'#b91c1c', stufe=q=>q>=95?'g':q>=90?'h':q>=85?'o':'r';
+  const pz=x=>x.toLocaleString('de-DE',{maximumFractionDigits:1})+' %', m2=x=>x==null?'':x.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' m²';
+  function auswerten(g,k=D){
+    const gr={},maengel=[],hinw=[];let o=0,m=0,rz=0;
+    for(const r of k.raeume){let hat=0;for(const p of k.punkte[r.l]?.p||[]){const w=wert(r,p,g);if(!w)continue;if(w.s==='h'){hinw.push([r,p,w]);continue}
+      hat=1;const x=gr[r.l]??={o:0,m:0};if(w.s==='ok'){x.o++;o++}else{x.m++;m++;maengel.push([r,p,w])}}rz+=hat}
+    return{gruppen:Object.entries(gr).map(([l,x])=>({t:k.punkte[l].t,o:x.o,n:x.o+x.m,q:100*x.o/(x.o+x.m)})).sort((a,b)=>a.q-b.q),maengel,hinw,o,m,n:o+m,rz,q:o+m?100*o/(o+m):null};
+  }
+  // Was seit 4 Wochen kein Rundgang bewertet hat. Erst wenn der erste Rundgang so lange her ist.
+  function luecken(){
+    const ab=iso(plus(heute(),-28)),vor=alle.filter(x=>x.objekt===D.schluessel&&x.datum<=S.datum);
+    if(!vor.some(x=>x.datum<=ab))return'';
+    const da=new Set();for(const g of vor)if(g.datum>ab)for(const r of D.raeume)if(r.w===S.wer)for(const p of punkte(r)){const w=wert(r,p,g);if(w&&w.s!=='h')da.add(p.a+'|'+p.g)}
+    const g={};for(const r of D.raeume)if(r.w===S.wer)for(const p of punkte(r))if(p.n===52){ // taegliche Arbeiten sind bei jedem Rundgang dabei
+      const n=/boden/i.test(p.g)?'Fußböden':/^Fliesen/.test(p.g)?'Fliesen- und Trennwände':p.g.split(/ incl| inkl|,| bis /)[0].trim(),x=g[n]??={t:p.tage,ok:false};if(da.has(p.a+'|'+p.g))x.ok=true}
+    const l=Object.entries(g).filter(([,x])=>!x.ok);return l.slice(0,5).map(([n,x])=>`<div><b>${e(n)}</b>${x.t.length===1?': am besten '+LANG[x.t[0]]+(x.t[0]<5?' oder '+LANG[x.t[0]+1]:''):''}</div>`).join('')+(l.length>5?`<div>und ${l.length-5} weitere Leistungen</div>`:'');
+  }
+
+  // ── Ansichten ──
+  const chips=(name,liste,akt)=>`<div class="qk-reihe">${liste.map(([v,t])=>`<button type="button" class="qk-chip ${v===akt?'an':''}" data-${name}="${e(v)}">${e(t)}</button>`).join('')}</div>`;
+  const kopf=()=>`<div class="qk-test">Testversion: Gespeichert wird nur in diesem Browser, nicht im MM. Die Reinigungstage sind noch Beispiele.</div>`;
+  const reiter=()=>chips('seite',[['raeume','Räume'],['ergebnis','Ergebnis'],['verlauf','Rundgänge']],S.seite);
+  function kundenListe(){
+    const q=S.ksuche.toLowerCase(),mm=(typeof getVisibleKunden==='function'?getVisibleKunden():[]).filter(o=>!isEh(o)),alleMM=typeof obj!=='undefined'?obj:[];
+    const passt=x=>!q||x.toLowerCase().includes(q),ehem=k=>{const o=alleMM.find(o=>o.id===k.mmId);return !!o&&isEh(o)};
+    const ok=K.filter(k=>kontrollierbar(k)&&!ehem(k)),ids=new Set(ok.map(k=>k.mmId));
+    const zeilen=ok.filter(k=>passt(k.objekt)).sort((a,b)=>a.objekt.localeCompare(b.objekt,'de')).map(k=>{
+      const l=alle.filter(x=>x.objekt===k.schluessel).sort((a,b)=>b.datum.localeCompare(a.datum)),a=l[0]&&auswerten(l[0],k),n=k.raeume.filter(r=>k.punkte[r.l]).length;
+      return `<button type="button" class="qk-raum" data-kunde="${e(k.schluessel)}"><span class="qk-wo"><b>${e(k.objekt)}</b><br><span class="qk-sub">${n} ${n===1?'Raum':'Räume'} mit LV · ${l[0]?'letzter Rundgang '+langD(vonIso(l[0].datum)):'noch kein Rundgang'}</span></span>${a&&a.n?`<b>${pz(a.q)}</b><span class="qk-badge qk-${stufe(a.q)}">Note ${note(a.q)}</span>`:''}</button>`}).join('');
+    const rest=mm.filter(o=>!ids.has(o.id)&&passt(o.name||'')).sort((a,b)=>(a.name||'').localeCompare(b.name||'','de'));
+    return `<div class="qk-karte">${zeilen||'<div class="qk-leer">Kein Kunde mit LV und Revieren gefunden.</div>'}</div>
+    ${rest.length?`<details class="qk-karte" style="margin-top:12px"${q?' open':''}><summary>Noch nicht kontrollierbar (${rest.length}), LV oder Reviere fehlen</summary><div class="qk-rest">${rest.map(o=>`<div>${e(o.name)}</div>`).join('')}</div></details>`:''}`;
+  }
+  const kunden=()=>`<h1>Qualitätskontrolle</h1><div class="qk-sub" style="margin-bottom:10px">Kunde wählen. Kontrolliert werden kann nur, wo LV und Reviere hinterlegt sind.</div><input id="qk-ksuche" placeholder="Kunde suchen" value="${e(S.ksuche)}"><div id="qk-kliste" style="margin-top:10px">${kundenListe()}</div>`;
+  function raeume(){
+    const da=D.raeume.filter(r=>r.w===S.wer),ges=[...new Set(da.map(r=>r.e))];if(!ges.includes(S.ge))S.ge=ges[0];const lk=luecken();
+    return `<div class="qk-reihe"><input type="date" id="qk-datum" value="${S.datum}" aria-label="Datum des Rundgangs"><span class="qk-sub">Rundgang ${kurzD(heute())}${S.datum===iso(new Date())?' (heute)':''}</span></div>
+    ${lk?`<div class="qk-karte qk-merke"><b>Seit 4 Wochen nicht kontrolliert</b>${lk}</div>`:''}
+    ${chips('wer',[['Reinigungskraft','Reinigungskräfte'],['Tagesmänner','Tagesmänner']],S.wer)}${chips('ge',ges.map(g=>[g,g]),S.ge)}
+    <input id="qk-suche" placeholder="Raum suchen, Nummer oder Name" value="${e(S.suche)}"><div class="qk-karte" style="margin-top:10px" id="qk-liste">${liste()}</div>`;
+  }
+  function liste(){
+    const q=S.suche.toLowerCase(),l=D.raeume.filter(r=>r.w===S.wer&&(q?(r.n+' '+r.b).toLowerCase().includes(q):r.e===S.ge));
+    return l.map(r=>{const f=faellig(r),off=f.filter(p=>!wert(r,p)).length,m=punkte(r).filter(p=>wert(r,p)?.s==='m').length;
+      const b=!D.punkte[r.l]?'<span class="qk-badge qk-y">LV-Gruppe offen</span>':m?`<span class="qk-badge qk-r">${m} ${m>1?'Mängel':'Mangel'}</span>`:f.length&&!off?'<span class="qk-badge qk-g">geprüft</span>':f.length?`<span class="qk-badge">${off} zu prüfen</span>`:'<span class="qk-badge">heute nichts</span>';
+      return `<button type="button" class="qk-raum" data-raum="${r.i}"><span class="qk-nr">${e(r.n)}</span><span class="qk-wo">${e(r.b)}<br><span class="qk-sub">${e([q?r.e:'',D.punkte[r.l]?.t||'',m2(r.m)].filter(Boolean).join(' · '))}</span></span>${b}</button>`}).join('')||'<div class="qk-leer">Kein Raum gefunden</div>';
+  }
+  const mehr=(k,w,frage)=>`<div class="qk-mehr"><textarea data-t="${k}" placeholder="${frage}">${e(w.t)}</textarea><label class="qk-foto">${w.f?'Foto ändern':'Foto aufnehmen'}<input type="file" accept="image/*" data-f="${k}" style="display:none"></label>${w.f?`<img class="qk-bild" src="${w.f}" alt="Foto">`:''}</div>`;
+  function punktHtml(r,p){
+    const w=wert(r,p)||{},k=e(key(r,p)),d=pruefbar(p,heute()),wann=p.n>=250?'':iso(d)===S.datum?' · heute dran':` · ${kurzD(d)} gereinigt`;
+    return `<div class="qk-punkt"><b>${e(p.g)}</b><div class="qk-sub">${e(p.a)} · ${e(p.t)}${wann}</div>
+    <div class="qk-wahl"><button type="button" data-s="ok" data-k="${k}" class="${w.s==='ok'?'ok':''}">In Ordnung</button><button type="button" data-s="m" data-k="${k}" class="${w.s==='m'?'m':''}">Mangel</button></div>${w.s==='m'?mehr(k,w,'Was ist nicht in Ordnung?'):''}</div>`;
+  }
+  function grauHtml(r,p){
+    const w=wert(r,p)||{},k=e(key(r,p));
+    return `<div class="qk-punkt qk-grau"><button type="button" class="qk-kopf" data-s="h" data-k="${k}"><span class="qk-wo"><b>${e(p.g)}</b><br><span class="qk-sub">${e(p.a)} · ${e(p.t)}</span></span><span class="qk-badge ${w.s==='h'?'qk-y':''}">${w.s==='h'?'Hinweis':'erst '+kurzD(naechst(p,heute()))}</span></button>${w.s==='h'?mehr(k,w,'Was ist aufgefallen? Zählt nicht in die Note.'):''}</div>`;
+  }
+  function raum(){
+    const r=D.raeume.find(x=>x.i===S.raum),f=faellig(r),rest=punkte(r).filter(p=>!f.includes(p)).sort((a,b)=>naechst(a,heute())-naechst(b,heute()));
+    return `<button type="button" class="qk-btn" data-zurueck>Zurück</button><h1 style="margin-top:14px">${e(r.n)} ${e(r.b)}</h1><div class="qk-sub">${e([r.e,D.punkte[r.l]?.t||'LV-Gruppe noch offen',m2(r.m)].filter(Boolean).join(' · '))}</div>
+    <h2>Heute bewerten (${f.length}) <span class="qk-sub">${kurzD(heute())}</span></h2>
+    ${f.length?`<div class="qk-karte">${f.map(p=>punktHtml(r,p)).join('')}</div>`:`<div class="qk-karte qk-leer">${D.punkte[r.l]?'Heute ist in diesem Raum nichts zu bewerten.':'Dieser Raum hat noch keine LV-Gruppe.'}</div>`}
+    ${rest.length?`<h2>Heute noch nicht dran (${rest.length})</h2><div class="qk-sub" style="margin-bottom:8px">Zählt nicht in die Note. Fällt trotzdem etwas auf: Zeile antippen und Hinweis schreiben.</div><div class="qk-karte">${rest.map(p=>grauHtml(r,p)).join('')}</div>`:''}
+    <div class="qk-reihe" style="margin-top:12px">${f.length?'<button type="button" class="qk-btn" data-alleok>Rest in Ordnung</button>':''}<button type="button" class="qk-btn qk-p" data-zurueck>Raum fertig</button></div>`;
+  }
+  const zeile=([r,p,w])=>`<div class="qk-punkt"><b>${e(r.n)} ${e(r.b)}</b><div>${e(p.g)}</div><div class="qk-sub">${e(w.t||'ohne Text')}</div>${w.f?`<img class="qk-bild" src="${w.f}" alt="Foto">`:''}</div>`;
+  function ergebnis(){
+    const a=auswerten(rg),hin=a.hinw.length?`<h2>Hinweise ohne Note (${a.hinw.length})</h2><div class="qk-karte">${a.hinw.map(zeile).join('')}</div>`:'';
+    const knoepfe=(a.n||a.hinw.length)?`<div class="qk-reihe" style="margin-top:14px">${a.n?'<button type="button" class="qk-btn qk-p" data-druck>Bericht drucken / PDF</button>':''}<button type="button" class="qk-btn" data-weg>Rundgang löschen</button></div>`:'';
+    if(!a.n)return `<div class="qk-karte qk-leer">Am ${kurzD(heute())} ist noch nichts bewertet.</div>${hin}${knoepfe}`;
+    return `<div class="qk-sub">${e(D.objekt)} · ${langD(heute())} · ${a.rz} ${a.rz===1?'Raum':'Räume'} geprüft</div>
+    <div class="qk-zahlen"><div class="qk-karte"><b>${pz(a.q)}</b><span class="qk-sub">gesamt</span></div><div class="qk-karte"><b>${note(a.q)}</b><span class="qk-sub">Note</span></div><div class="qk-karte"><b>${a.n}</b><span class="qk-sub">Punkte bewertet</span></div><div class="qk-karte"><b>${a.m}</b><span class="qk-sub">Mängel</span></div></div>
+    <h2>Nach Raumgruppe</h2><div class="qk-karte">${a.gruppen.map(x=>`<div class="qk-erg"><div class="qk-z"><span class="qk-wo">${e(x.t)}<br><span class="qk-sub">${x.o} von ${x.n} Punkten in Ordnung</span></span><b>${pz(x.q)}</b><span class="qk-badge qk-${stufe(x.q)}">Note ${note(x.q)}</span></div><div class="qk-balken"><i style="width:${x.q}%;background:${farbe(x.q)}"></i><u></u></div></div>`).join('')}</div>
+    <div class="qk-sub" style="margin-top:6px">Strich im Balken = 85 %, darunter darf der Kunde laut Vertrag kürzen.<br>Noten: 1 ab 95 %, 2 ab 90 %, 3 ab 85 %, 4 ab 80 %, 5 ab 70 %, darunter 6.</div>
+    <h2>Mängel (${a.m})</h2><div class="qk-karte">${a.maengel.map(zeile).join('')||'<div class="qk-leer">Keine Mängel</div>'}</div>${hin}${knoepfe}`;
+  }
+  function verlauf(){
+    const l=alle.filter(x=>x.objekt===D.schluessel).sort((a,b)=>b.datum.localeCompare(a.datum));
+    return `<div class="qk-karte">${l.map(g=>{const a=auswerten(g);return `<button type="button" class="qk-raum" data-rundgang="${g.datum}"><span class="qk-wo"><b>${langD(vonIso(g.datum))}</b><br><span class="qk-sub">${a.rz} ${a.rz===1?'Raum':'Räume'} · ${a.m} ${a.m===1?'Mangel':'Mängel'} · ${a.hinw.length} ${a.hinw.length===1?'Hinweis':'Hinweise'}${g.von?' · '+e(g.von):''}</span></span>${a.n?`<b>${pz(a.q)}</b><span class="qk-badge qk-${stufe(a.q)}">Note ${note(a.q)}</span>`:''}</button>`}).join('')||'<div class="qk-leer">Noch kein Rundgang gespeichert.</div>'}</div>`;
+  }
+  function zeig(oben){
+    if(!el()||!K.length)return;
+    el().innerHTML=kopf()+(!D?kunden():S.raum!=null&&S.seite==='raeume'?raum():`<div class="qk-z"><div class="qk-wo"><h1>${e(D.objekt)}</h1><div class="qk-sub">Qualitätskontrolle</div></div><button type="button" class="qk-btn" data-kundenliste>Kunde wechseln</button></div>${reiter()}${S.seite==='ergebnis'?ergebnis():S.seite==='verlauf'?verlauf():raeume()}`);
+    if(oben)window.scrollTo(0,0);
+  }
+
+  // ── Bericht (eigener Rahmen, damit das MM nicht mitgedruckt wird) ──
+  function berichtHtml(){
+    const a=auswerten(rg),logo=typeof NEU_LOGO==='string'?`<img class="logo" src="${NEU_LOGO}" alt="">`:'';
+    const tab=l=>`<table><thead><tr><th style="width:26%">Raum</th><th style="width:34%">Leistung</th><th>Feststellung</th></tr></thead><tbody>${l.map(([r,p,w])=>`<tr><td><b>${e(r.n)}</b> ${e(r.b)}<br><small>${e(r.e)}</small></td><td>${e(p.g)}<br><small>${e(p.a)}</small></td><td>${e(w.t||'')}${w.f?`<br><img class="f" src="${w.f}" alt="">`:''}</td></tr>`).join('')}</tbody></table>`;
+    return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Qualitaetskontrolle_${e(D.schluessel)}_${rg.datum}</title><style>
+@page{size:A4;margin:17mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font:10.5pt/1.4 Arial,sans-serif;color:#1d1d1f;margin:0}
+.kopf{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8mm}.logo{width:55mm}h1{font-size:18pt;margin:0 0 2mm}h2{font-size:13pt;color:#0b2a5b;margin:8mm 0 3mm;break-after:avoid}small{color:#6e6e73}
+table{width:100%;border-collapse:collapse;font-size:9.5pt}th{background:#0b2a5b;color:#fff;text-align:left;padding:2mm}td{padding:2mm;border-bottom:1px solid #d2d2d7;vertical-align:top}tr{break-inside:avoid}thead{display:table-header-group}.z{text-align:right}
+.f{max-width:55mm;max-height:55mm;margin-top:2mm;border-radius:2mm}.u{display:flex;gap:15mm;margin-top:22mm;break-inside:avoid}.u div{flex:1;border-top:1px solid #1d1d1f;padding-top:1.5mm;font-size:9pt}</style></head><body>
+<div class="kopf"><div><h1>Qualitätskontrolle</h1>${e(D.objekt)}<br>Rundgang ${langD(vonIso(rg.datum))}${rg.von?'<br>Geprüft von '+e(rg.von):''}</div>${logo}</div>
+<b>Ergebnis: ${pz(a.q)}, Note ${note(a.q)}</b><br>${a.rz} ${a.rz===1?'Raum':'Räume'} geprüft, ${a.n} Punkte bewertet, davon ${a.o} in Ordnung und ${a.m} mit Mangel.
+<h2>Ergebnis nach Raumgruppe</h2><table><thead><tr><th>Raumgruppe</th><th class="z">Punkte</th><th class="z">In Ordnung</th><th class="z">Ergebnis</th><th class="z">Note</th></tr></thead><tbody>${a.gruppen.map(x=>`<tr><td>${e(x.t)}</td><td class="z">${x.n}</td><td class="z">${x.o}</td><td class="z">${pz(x.q)}</td><td class="z">${note(x.q)}</td></tr>`).join('')}</tbody></table>
+<h2>Mängel</h2>${a.m?tab(a.maengel):'Keine Mängel festgestellt.'}${a.hinw.length?`<h2>Hinweise ohne Bewertung</h2>${tab(a.hinw)}`:''}
+<div class="u"><div>Datum, Unterschrift Auftragnehmer</div><div>Datum, Unterschrift Auftraggeber</div></div></body></html>`;
+  }
+  function drucken(){
+    document.getElementById('qk-druck')?.remove();const f=document.createElement('iframe');f.id='qk-druck';f.style.cssText='position:fixed;right:0;bottom:0;width:0;height:0;border:0';
+    f.onload=()=>{f.contentWindow.focus();f.contentWindow.print()};f.srcdoc=berichtHtml();document.body.appendChild(f);
+  }
+  async function foto(datei){ // verkleinert, sonst wird der Browser-Speicher voll
+    const b=await createImageBitmap(datei),z=Math.min(1,1200/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*z);c.height=Math.round(b.height*z);
+    c.getContext('2d').drawImage(b,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.8);
+  }
+
+  // ── Bedienung ──
+  function klick(ev){
+    const b=ev.target.closest('button');if(!b)return;const d=b.dataset;
+    if(d.kunde){kunde(K.find(k=>k.schluessel===d.kunde));zeig(1)}else if('kundenliste'in d){if(tTimer){tTimer=0;sichern()}D=null;S.raum=null;zeig(1)}
+    else if(d.seite){S.seite=d.seite;S.raum=null;zeig()}
+    else if(d.wer){S.wer=d.wer;S.suche='';zeig()}else if(d.ge){S.ge=d.ge;S.suche='';zeig()}
+    else if(d.raum){S.raum=+d.raum;zeig(1)}else if('zurueck'in d){S.raum=null;zeig(1)}
+    else if(d.rundgang){waehle(d.rundgang);S.seite='ergebnis';zeig(1)}
+    else if(d.s){const w=rg.w[d.k];if(w?.s===d.s){if((w.t||w.f)&&!confirm('Text und Foto zu diesem Punkt verwerfen?'))return;delete rg.w[d.k]}else{if(d.s==='ok'&&w&&(w.t||w.f)&&!confirm('Text und Foto zu diesem Punkt verwerfen?'))return;rg.w[d.k]={s:d.s}}sichern();zeig()}
+    else if('alleok'in d){const r=D.raeume.find(x=>x.i===S.raum);for(const p of faellig(r))rg.w[key(r,p)]??={s:'ok'};sichern();zeig()}
+    else if('druck'in d)drucken();
+    else if('weg'in d){if(!confirm('Rundgang vom '+langD(heute())+' mit allen Bewertungen und Fotos löschen?'))return;rg.w={};sichern();zeig(1)}
+  }
+  function eingabe(ev){const t=ev.target;
+    if(t.id==='qk-ksuche'){S.ksuche=t.value;document.getElementById('qk-kliste').innerHTML=kundenListe()}
+    else if(t.id==='qk-suche'){S.suche=t.value;document.getElementById('qk-liste').innerHTML=liste()}
+    else if(t.dataset.t&&rg?.w[t.dataset.t]){rg.w[t.dataset.t].t=t.value;clearTimeout(tTimer);tTimer=setTimeout(()=>{tTimer=0;sichern()},400)}}
+  async function wechsel(ev){const t=ev.target;
+    if(t.id==='qk-datum'){if(t.value){waehle(t.value);zeig()}return}
+    if(t.dataset.f&&t.files[0]){const g=rg,k=t.dataset.f;try{const f=await foto(t.files[0]);if(g.w[k]){g.w[k].f=f;if(g===rg){await sichern();zeig()}}}catch(x){showAlert('Foto konnte nicht gelesen werden.','#b91c1c')}}}
+
+  async function zeigen(){
+    if(!K.length)return;
+    if(!geladen){geladen=true;const c=el();c.addEventListener('click',klick);c.addEventListener('input',eingabe);c.addEventListener('change',wechsel);
+      try{db=await oeffnen();alle=await tat('readonly',s=>s.getAll())}catch(x){geladen=false;el().textContent='Der Speicher dieses Browsers ist nicht erreichbar.';return}}
+    zeig();
+  }
+  const rechte=()=>{const b=document.getElementById('tab-qk-btn');if(b)b.style.display=K.length&&typeof isAdmin==='function'&&isAdmin()?'':'none'};
+  if(!LIVE&&document.head){const s=document.createElement('script');s.src='qualitaetskontrolle-daten.js';const da=()=>{const q=window.QK_DATEN;K=q?q.kunden||[q]:[];rechte()};s.onload=da;
+    // Aus dem Ordner GitHub geoeffnet: die Datei liegt eine Ebene hoeher
+    s.onerror=()=>{if(!/\/GitHub\//i.test(location.pathname))return;const z=document.createElement('script');z.src='../qualitaetskontrolle-daten.js';z.onload=da;document.head.appendChild(z)};document.head.appendChild(s)}
+  return{zeigen,rechte,berichtHtml,_test:{S,faellig,naechst,luecken,auswerten,rundgang:()=>rg,alle:()=>alle}};
+})();
+</script>
 </body></html>
